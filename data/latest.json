@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-11-30T09:49:13.610188+00:00",
+  "generated_at": "2026-11-30T10:08:10.654136+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-11-30",
@@ -74,9 +74,9 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 23.58,
-      "change": -0.23,
-      "pct": -0.966,
+      "value": 23.45,
+      "change": -0.36,
+      "pct": -1.512,
       "date": "2026-11-30",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 32.923,
-      "change": 0.0051,
-      "pct": 0.015,
+      "value": 32.933,
+      "change": 0.0151,
+      "pct": 0.046,
       "date": "2026-11-30",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -246,20 +246,6 @@
   ],
   "news": [
     {
-      "region": "台灣",
-      "title": "三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(8299)群聯、(2412)中華電，法人合計買超528.82億元 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOMmZJZ3lId0RucmZBYXZQQjV0RE1iamlmamF5M0kwdjZMZmVGQmNDdkhxTXZJTzBQUmx0NmFiZk9WT2dVUDQtbUNQck8tdjRfRWpITnhyUmZhSUFCTzhQRXZnSEgyNmg4NlA1ZlUzVWFhTVN4V1UtZzZnWEpsZzVvMEdmY3ZMWDdrU3psbTVXVTlIYTJ6QXR6MUdram9HcEd1LXFhNGZwY3VGN1M5UVR3VXBDdUNtaS02Y0k5Uzl1Nl9McENFSno4ZXFlR2MxVTNtRGUwam9Bc1JNeThXTlpTd0tpTFYyaWhyUVJqTkFHT0lvUkZSeDlhVHpjRDRONE1FRDF5c0ZxcWw4SkIyeXYzMkxCTElZV2dqS0xYdHBSaWs2Q3pIZG9SZjZxTjE0eS0xREV0Wk9PYldRNHBGU2dGZjVzWnNBS2kyTEdqclF6N2dxZGhzLURGTGg4N1RuNU5wNG80NXpEd3hNV1VUdllzNkh1eDVveHB3ajMzanhUR0RMRVV0d05xbXpCeUp0VGNwWENFODdodnFja24wYjV1TlZ0SDVIdTg3TWs1dGh0blFGalpmWnRILVdrQWF0bmVYczFfd0gwWWRsYjJDWG9EQ1hHUC1hVlYxSjVHc3E1cUFIaU8xZnNybGI5SHRJNWY3UXlXR3VqRmRnS2o4bE0tVjdlMUlaZllhaHE3TEp2ZWtsMW05VFNuTzlrZmwzY2FBVkJwQnYwcjN1VXRlQm9hM0VyQkxsSjRzTXppUEdYT2ZKc2VmT3JhdW1NakNfTW43T2R5UEFTay1aX1BPMm80?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-11-30T08:55:46+00:00"
-    },
-    {
-      "region": "台灣",
-      "title": "MSCI季度調整生效！台股收漲1,811點 台積電收高100元 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwaGNLSFk3d0FBaEFyWlNONUE3WFRfQjQwX1I5OTR5WlFYMmNjZU5HWmh4WnBZQWltY3BtLUZBeGs3QUVyaWhITjA4aGVyczZ30gFWQVVfeXFMUHJjN3doUWhzaXViZDRoZmg1S0dVMlk1RzRxMHQ1eG9FN2VPY1ZDMFZ2bFgyTUFoN1pCQkloNi1ZdTZZTjl6SkJ6VU9aUXEtZnpkRnhQYmc?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-30T05:41:13+00:00"
-    },
-    {
       "region": "美國",
       "title": "TradingView上由CNBC TV18發佈的新聞，2026-11-28 — cnbctv:985c660e6094b:0 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hUGFqei1DYzdHZGFNZHZTLXVNX0tCZ1Z0VEFiUGpzek94THhTQlYxbUNCdG91WVhrSEZUeFBZT3pvS2d1eTJvMXRFNEdncFRhb0NwaFdCSW85bHE1VXVDYldfX2NtZmRqbWttdzVxS0ZFa05wSk9Hem1Mb1dCOUE?oc=5",
@@ -286,6 +272,13 @@
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMWgtWWVVRVNrNDhHNy05eFZPbVVmTUFNUURoWTZncHM4ZXBobEpJOEhaOXNkX0p2UHBsRU9VWElzLW40R2JwdkJPQUV3eFBBbEd5dkVqOThUNHdLOXRDckNWU0h2NzRFSTBqeG9fTVFvWUZQZWQtTXFXVTgyYWZESG9UaTBVSVNja1FmcEdGOEFFRnp3VmQ3a0FEY2VvWVJlcXpQTTlmbU5XVmszNVlUV0lNNEtmVDNWM2FHVnl0VlF2VXllSjFWUjdWWi1ydkxtcnVJaWRmWE5WeVhKRUpCbE1iMm9VT2txZUx2Vk0yaE9oM05QS2ZQNUhqNll6Tm40TFR1aXZLMFNFcjdDQjdtNFlSRzhHVkhvTjh5Vg?oc=5",
       "source": "TradingView",
       "published_at": "2026-11-27T10:43:10+00:00"
+    },
+    {
+      "region": "台灣",
+      "title": "台股開高強彈逾950點！聯發科扛多頭大旗、台積電卻陷震盪 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sdERhU1Jhd1lkZlBlbGpybW5pRXBFTk9WcVc4RTl1X0tuQWYzcDhNd1ZEVkRUR213cERyUXB5cFNmME0zeGpUa2s2MUJrLTVQ0gFWQVVfeXFMTkI4M0plX2M4UG1wVm9mbXlUaWFkdk5mYzJ4QVJvbWZudTFQZXZsYVV6X3p3UUVpR0tMbHFpUVVtX2dfNUp0MEk5Z21XVGU1aWJqUzdHX2c?oc=5",
+      "source": "UDN",
+      "published_at": "2026-11-26T01:19:54+00:00"
     },
     {
       "region": "美國",
@@ -328,6 +321,13 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDcyeU5DckdsUjZuVXdBbHU1aEV2WjdaVmJaR0hKLWo0NHp5QXpKTGYzLVlQZEtqRUVkN0hLTGxIbV85ZWpCQmN5cm9CQzhnVUFpMGdQM3NMODEtVlVIYURCNVpDVl9uR2NrX2ZSc0ZIeGVYc2VmZUpnZWdTcGZFakktaUVESDN3RUYtUw?oc=5",
       "source": "ETF Database",
       "published_at": "2026-11-24T16:59:27+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Nasdaq opens 1.6% lower as Nvidia rally fades, AI stocks slide - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWUxLZXc0dlpWN2lGZGJDLXNySEFqM012ejkyUmtnMHBPYUVKd3c5bmJVVXhVbzJpOFhadXJDbEN2QUM5YzkxSGM4bmRoMEVVNmNoLXYwUG91VGFTU1dBUHRZWmlGa1AzczZFZE15Y2taRDBZbHl5LWdFMHFVQTJ1SFhYWm9ERXhBTmQtR0o0YnFicXgyVkRkR2pIREFaODJFeVpmSHlOTzl0Vk91WHMzbGR1VlRmaHZ3ZG5Jd0d4Ty1oYXdBMG5NUFRTMThrRGlS?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-24T14:44:03+00:00"
     }
   ],
   "risk": {
