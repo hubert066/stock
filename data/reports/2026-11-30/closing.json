@@ -1,0 +1,538 @@
+{
+  "date": "2026-11-30",
+  "session": "closing",
+  "status": "ok",
+  "generated_at": "2026-11-30T13:06:45.640Z",
+  "scheduled_at": "2026-11-30T14:00:00+08:00",
+  "production": "chatgpt_scheduled_source_checked",
+  "note": "延遲收盤補發；產製及研究截止 2026-11-30T13:06:45.640Z，台股行情截止13:30，美股為11/27半日市13:00 ET。中央社與TVBS獨立核實；成交額採盤中競價口徑，億元。",
+  "prices": {
+    "taiex": {
+      "name": "TAIEX 加權指數",
+      "value": 41119.55,
+      "pct": 4.61,
+      "change": 1811.47,
+      "date": "2026-11-30",
+      "source": "中央社／TVBS",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx",
+      "asof": "13:30 收盤",
+      "open": 39904.07,
+      "high": 41208.27,
+      "low": 39904.07,
+      "previous_close": 39308.08,
+      "turnover_billion_twd": 9955.97
+    },
+    "sp500": {
+      "name": "S&P 500",
+      "value": 7297.49,
+      "pct": 1.6,
+      "change": 114.71,
+      "date": "2026-11-27",
+      "source": "SPXSet／Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "nasdaq": {
+      "name": "NASDAQ",
+      "value": 24129.5,
+      "pct": 2.31,
+      "change": 543.7,
+      "date": "2026-11-27",
+      "source": "SPXSet／Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "dow": {
+      "name": "Dow Jones",
+      "value": 50774.94,
+      "pct": 1.18,
+      "change": 591.99,
+      "date": "2026-11-27",
+      "source": "SPXSet／Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "russell": {
+      "name": "Russell 2000",
+      "value": 2750.3,
+      "pct": 1.71,
+      "change": 46.24,
+      "date": "2026-11-27",
+      "source": "SPXSet／Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "sox": {
+      "name": "SOX",
+      "value": 9186.71,
+      "pct": 4.69,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "StockQ／經濟日報",
+      "url": "https://stockq.org/index/SOX.php",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "vix": {
+      "name": "VIX",
+      "value": 23.81,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "SPXSet／Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "us10y": {
+      "name": "美國10年期公債",
+      "value": 4.94,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "SPXSet／Portfolio Terminal",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026",
+      "asof": "美東半日市收盤／日資料"
+    },
+    "usd_twd": {
+      "name": "USD/TWD",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "tsmc": {
+      "name": "台積電",
+      "value": 2280,
+      "pct": 4.59,
+      "change": 100,
+      "date": "2026-11-30",
+      "source": "TVBS／優分析",
+      "url": "https://news.tvbs.com.tw/money/4058343",
+      "asof": "13:30 收盤"
+    }
+  },
+  "watchlist": [
+    {
+      "name": "台積電",
+      "value": 2280,
+      "pct": 4.59,
+      "change": 100,
+      "date": "2026-11-30",
+      "source": "TVBS／優分析",
+      "url": "https://news.tvbs.com.tw/money/4058343",
+      "asof": "13:30 收盤",
+      "symbol": "2330.TW"
+    },
+    {
+      "name": "聯發科",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2454.TW"
+    },
+    {
+      "name": "鴻海",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2317.TW"
+    },
+    {
+      "name": "台達電",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2308.TW"
+    },
+    {
+      "name": "廣達",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2382.TW"
+    },
+    {
+      "name": "元大台灣50",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "0050.TW"
+    },
+    {
+      "name": "富邦科技",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "0052.TW"
+    },
+    {
+      "name": "富邦NASDAQ",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "00662.TW"
+    },
+    {
+      "name": "元大S&P500",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "00646.TW"
+    },
+    {
+      "name": "NVIDIA",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "NVDA"
+    },
+    {
+      "name": "Amazon",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AMZN"
+    },
+    {
+      "name": "AMD",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AMD"
+    },
+    {
+      "name": "美光",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "MU"
+    },
+    {
+      "name": "Broadcom",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AVGO"
+    },
+    {
+      "name": "Microsoft",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "MSFT"
+    },
+    {
+      "name": "Apple",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AAPL"
+    },
+    {
+      "name": "台積電ADR",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "TSM"
+    },
+    {
+      "name": "Vanguard S&P 500 ETF",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-27",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "VOO"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "原物料",
+      "symbol": "XLB",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "房地產",
+      "symbol": "XLRE",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "通訊服務",
+      "symbol": "XLC",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "工業",
+      "symbol": "XLI",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "公用事業",
+      "symbol": "XLU",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "必需消費",
+      "symbol": "XLP",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "非必需消費",
+      "symbol": "XLY",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "醫療保健",
+      "symbol": "XLV",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    },
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "pct": null,
+      "date": "2026-11-27",
+      "source": "未完整核實",
+      "url": null,
+      "asof": "美東收盤",
+      "value": null
+    }
+  ],
+  "news": [
+    {
+      "title": "台股強勢反彈，權值股領漲",
+      "source": "TVBS",
+      "url": "https://news.tvbs.com.tw/money/4058343",
+      "published_at": "2026-11-30T13:58:00+08:00"
+    }
+  ],
+  "risk": {
+    "level": "高波動風險",
+    "score": "定性評級",
+    "description": "單日大幅反彈不代表波動風險消失。",
+    "signals": [
+      "單日漲幅4.61%",
+      "日內振幅1304.20點",
+      "成交額較前日增加49.47%"
+    ]
+  },
+  "headline": "台股放量反彈，收復41,000點",
+  "summary": "加權指數41,119.55點，漲1,811.47點（4.61%），盤中成交額9,955.97億元。台積電收2,280元。",
+  "thesis": "價量同向且上漲家數占優，反彈具廣度；仍需觀察後續成交與價格能否延續。",
+  "factors": [
+    {
+      "title": "事實｜價量",
+      "text": "成交額較前一交易日6,660.69億元增加49.47%，收盤接近日高。",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx"
+    },
+    {
+      "title": "事實｜市場廣度",
+      "text": "上市上漲804家、下跌238家、持平68家。",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx"
+    },
+    {
+      "title": "推論｜延續性",
+      "text": "強勢反彈尚不足以證明中期趨勢反轉。"
+    }
+  ],
+  "scenarios": [],
+  "validation": {
+    "scenario": "無法驗證",
+    "text": "未取得可驗證事前早盤情境，不回填預測。"
+  },
+  "sources": [
+    {
+      "id": "s0",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx"
+    },
+    {
+      "id": "s1",
+      "url": "https://news.tvbs.com.tw/money/4058343"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.spxset.com/folio/us-market-close-report-2026-11-27"
+    },
+    {
+      "id": "s3",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/november-27-2026"
+    },
+    {
+      "id": "s4",
+      "url": "https://stockq.org/index/SOX.php"
+    },
+    {
+      "id": "s5",
+      "url": "https://money.udn.com/money/story/123398/9907695"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.cna.com.tw/news/afe/202611270102.aspx"
+    },
+    {
+      "id": "s7",
+      "url": "https://goodinfo.tw/tw/index.asp"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.geyemeigu.com/daily/2026-11-28/"
+    },
+    {
+      "id": "s9",
+      "url": "https://www.spxset.com/folio/us-market-close-report-2026-11-27"
+    }
+  ],
+  "warnings": [
+    "Goodinfo與盤中成交額口徑不同，不混用。",
+    "匯率、期貨、20日均額、個別ETF及未能交叉核實個股留null。",
+    "產業指數與ETF不可混用，未核實者留null。",
+    "VIX點位一致但漲跌幅來源不一致，漲跌幅留null。"
+  ],
+  "next_session_scenarios": [
+    {
+      "id": "A",
+      "title": "強勢延續",
+      "threshold": "≥41,208.27",
+      "text": "觀察突破今日高點後的成交及廣度。"
+    },
+    {
+      "id": "B",
+      "title": "區間整理",
+      "threshold": "39,904.07至未滿41,208.27",
+      "text": "觀察反彈缺口與權值股表現。"
+    },
+    {
+      "id": "C",
+      "title": "反彈轉弱",
+      "threshold": "低於39,904.07",
+      "text": "留意開盤缺口回補風險。"
+    }
+  ]
+}
