@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-01",
+  "session": "institution",
+  "status": "ok",
+  "generated_at": "2026-12-01T15:24:35.167Z",
+  "scheduled_at": "2026-12-01T15:30:00+08:00",
+  "production": "chatgpt_scheduled_source_checked",
+  "note": "延遲補發；台股13:30收盤，法人15:07報導。成交額採一般收盤競價口徑，非含盤後定價或鉅額。研究截止為實際產製時間。",
+  "prices": {
+    "taiex": {
+      "name": "TAIEX 加權指數",
+      "value": 41540.04,
+      "pct": 1.02,
+      "change": 420.49,
+      "date": "2026-12-01",
+      "source": "中央社／時報",
+      "url": "https://www.cna.com.tw/news/afe/202612010138.aspx",
+      "asof": "13:30 收盤",
+      "open": 41118.57,
+      "high": 42291.2,
+      "low": 41118.57,
+      "previous_close": 41119.55,
+      "turnover_billion_twd": 10106.6
+    },
+    "sp500": {
+      "name": "S&P 500",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "nasdaq": {
+      "name": "NASDAQ",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "dow": {
+      "name": "Dow Jones",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "russell": {
+      "name": "Russell 2000",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "sox": {
+      "name": "SOX",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "vix": {
+      "name": "VIX",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "us10y": {
+      "name": "美國10年期公債",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "usd_twd": {
+      "name": "USD/TWD",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "tsmc": {
+      "name": "台積電",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    }
+  },
+  "watchlist": [
+    {
+      "name": "台積電",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2330.TW"
+    },
+    {
+      "name": "聯發科",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2454.TW"
+    },
+    {
+      "name": "鴻海",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2317.TW"
+    },
+    {
+      "name": "台達電",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2308.TW"
+    },
+    {
+      "name": "廣達",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "2382.TW"
+    },
+    {
+      "name": "元大台灣50",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "0050.TW"
+    },
+    {
+      "name": "富邦科技",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "0052.TW"
+    },
+    {
+      "name": "富邦NASDAQ",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "00662.TW"
+    },
+    {
+      "name": "元大S&P500",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "00646.TW"
+    },
+    {
+      "name": "NVIDIA",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "NVDA"
+    },
+    {
+      "name": "Amazon",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AMZN"
+    },
+    {
+      "name": "AMD",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AMD"
+    },
+    {
+      "name": "美光",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "MU"
+    },
+    {
+      "name": "Broadcom",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AVGO"
+    },
+    {
+      "name": "Microsoft",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "MSFT"
+    },
+    {
+      "name": "Apple",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "AAPL"
+    },
+    {
+      "name": "台積電ADR",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "TSM"
+    },
+    {
+      "name": "Vanguard S&P 500 ETF",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "symbol": "VOO"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "原物料",
+      "symbol": "XLB",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "房地產",
+      "symbol": "XLRE",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "通訊服務",
+      "symbol": "XLC",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "工業",
+      "symbol": "XLI",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "公用事業",
+      "symbol": "XLU",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "必需消費",
+      "symbol": "XLP",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "非必需消費",
+      "symbol": "XLY",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "醫療保健",
+      "symbol": "XLV",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    },
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "pct": null,
+      "date": "2026-11-30",
+      "source": "未核實",
+      "url": null,
+      "asof": null,
+      "value": null
+    }
+  ],
+  "news": [],
+  "risk": {
+    "level": "中高風險",
+    "score": "定性評級",
+    "description": "高檔震盪，反彈延續性待驗證。",
+    "signals": [
+      "日內高低差1172.63點",
+      "收盤較高點低751.16點"
+    ]
+  },
+  "headline": "投信主導法人買超，價漲量微增",
+  "summary": "加權收41540.04點，漲420.49點（1.02%），成交10106.6億元。 三大法人買超257.31億元，投信為主。",
+  "thesis": "價格續升但收盤遠離日高，尚不能確認趨勢反轉。",
+  "factors": [
+    {
+      "title": "事實｜價量",
+      "text": "同口徑成交額較前日9955.97億元增加1.51%。",
+      "url": "https://www.cna.com.tw/news/afe/202612010138.aspx"
+    },
+    {
+      "title": "推論｜波動",
+      "text": "日內回落顯示上方供給仍需觀察。"
+    },
+    {
+      "title": "事實｜法人",
+      "text": "外資16.98、投信238.33、自營商2億元買超。",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html"
+    }
+  ],
+  "scenarios": [],
+  "validation": {
+    "scenario": "無法驗證",
+    "text": "無可驗證事前情境，不回填預測。"
+  },
+  "sources": [
+    {
+      "id": "s0",
+      "url": "https://www.cna.com.tw/news/afe/202612010138.aspx"
+    },
+    {
+      "id": "s1",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6376856001"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.twse.com.tw/zh/ETFortune/"
+    },
+    {
+      "id": "s4",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html"
+    },
+    {
+      "id": "s5",
+      "url": "https://stock.ezbox.idv.tw/index.php"
+    }
+  ],
+  "warnings": [
+    "非核心美股、ETF、匯率、個股及期貨未完成核實，留null。",
+    "成交額欄位沿用既有schema，數值單位為億元。"
+  ],
+  "institutional_data": {
+    "market": "上市",
+    "total": {
+      "value": 257.31,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "MoneyDJ／ezbox",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html",
+      "asof": "15:07 報導"
+    },
+    "foreign": {
+      "value": 16.98,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "MoneyDJ／ezbox",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html",
+      "asof": "15:07 報導"
+    },
+    "trust": {
+      "value": 238.33,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "MoneyDJ／ezbox",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html",
+      "asof": "15:07 報導"
+    },
+    "dealer": {
+      "value": 2,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "MoneyDJ／ezbox",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html",
+      "asof": "15:07 報導"
+    },
+    "dealer_proprietary": {
+      "value": -11.34,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "MoneyDJ／ezbox",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html",
+      "asof": "15:07 報導"
+    },
+    "dealer_hedge": {
+      "value": 13.34,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "MoneyDJ／ezbox",
+      "url": "https://tw.stock.yahoo.com/news/12-1%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85257-31%E5%84%84%E5%85%83-070700701.html",
+      "asof": "15:07 報導"
+    },
+    "foreign_tx_net_open_interest": {
+      "value": null,
+      "unit": "口",
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "foreign_tx_night_net_trades": {
+      "value": null,
+      "unit": "口",
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "tpex_total": {
+      "value": null,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    }
+  },
+  "price_volume": {
+    "turnover": {
+      "value": 10106.6,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "中央社／時報",
+      "url": "https://www.cna.com.tw/news/afe/202612010138.aspx",
+      "asof": "13:30"
+    },
+    "previous_turnover": {
+      "value": 9955.97,
+      "unit": "新台幣億元",
+      "date": "2026-11-30",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx",
+      "asof": "13:30"
+    },
+    "average_20_turnover": {
+      "value": null,
+      "unit": "新台幣億元",
+      "date": "2026-12-01",
+      "source": "未核實",
+      "url": null,
+      "asof": null
+    },
+    "analysis": "價漲量微增1.51%，法人買超以投信為主，外資回補規模較前日縮小。",
+    "watch_points": [
+      "外資買盤延續性",
+      "42291.20高點",
+      "成交額變化"
+    ]
+  }
+}
