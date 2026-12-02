@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-02T22:41:10.167329+00:00",
+  "generated_at": "2026-12-02T22:58:17.027066+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-02",
@@ -253,13 +253,6 @@
       "published_at": "2026-12-01T08:00:00+00:00"
     },
     {
-      "region": "台灣",
-      "title": "台積電尾盤殺7568張賣單收平盤！ 台股上漲420點收41540點 - 台視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByNi1kaC1WTWhrM1VMWUtURFdlUm5aMktTd3AtLVh1cloxNHQ2WGs3MkJsSjN2RmxNUnhYUEN1WHRoODhPM0VsbGIweThWU28wYmVuNGIwbw?oc=5",
-      "source": "台視新聞網",
-      "published_at": "2026-12-01T05:29:30+00:00"
-    },
-    {
       "region": "美國",
       "title": "AI stocks rose for two consecutive days at month-end, with U.S. memory and optical communication stocks continuing to lead gains. The S&P 500 still posted a cumulative decline of 3% in November, while gold reversed from intraday highs to close lower. - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHBXSFQ0Qi1DU19tNzVCckppTVVkQjhldzNHS1VXUmNCb3ZSNUFRQkVLWXJvVWdlbUVfTkd0ZjNsWVR4MU9NM19hd0tfRlFJYk1SdXQwTVFwN2lpOTNMT1JFMjhacUZnU2l1OUxjeTR3eHBPWGhTdjhjSlFkLTZScHlPUy11Ukd2LVFITW81cUF2WTV2UHNnN1ZSWQ?oc=5",
@@ -286,6 +279,13 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmFrbUIyODVUYmZyUVVfNmRBOGFaZDIwWjRqdnJYQm10T3JlbHhvOWI5czR3czJiQ0pBMjcyMFRVd0djRXNaMXZMZ1M3SWxaSUFmal80aVZIbUJXX0hnSk1IZkVwbUk3QUxBS1I3YWw5TjBUbXZZa0FDejVIdlcxNg?oc=5",
       "source": "今周刊",
       "published_at": "2026-11-30T07:23:00+00:00"
+    },
+    {
+      "region": "台灣",
+      "title": "MSCI季度調整生效！台股收漲1,811點 台積電收高100元 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwaGNLSFk3d0FBaEFyWlNONUE3WFRfQjQwX1I5OTR5WlFYMmNjZU5HWmh4WnBZQWltY3BtLUZBeGs3QUVyaWhITjA4aGVyczZ30gFWQVVfeXFMUHJjN3doUWhzaXViZDRoZmg1S0dVMlk1RzRxMHQ1eG9FN2VPY1ZDMFZ2bFgyTUFoN1pCQkloNi1ZdTZZTjl6SkJ6VU9aUXEtZnpkRnhQYmc?oc=5",
+      "source": "UDN",
+      "published_at": "2026-11-30T05:41:13+00:00"
     },
     {
       "region": "美國",
