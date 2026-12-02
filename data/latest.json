@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-02T07:15:33.378565+00:00",
+  "generated_at": "2026-12-02T22:41:10.167329+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-02",
-    "sp500": "2026-12-01",
-    "sox": "2026-12-01",
-    "vix": "2026-12-01",
+    "sp500": "2026-12-02",
+    "sox": "2026-12-02",
+    "vix": "2026-12-02",
     "usd_twd": "2026-12-02",
-    "us10y": "2026-12-01"
+    "us10y": "2026-12-02"
   },
   "prices": {
     "taiex": {
@@ -24,69 +24,69 @@
     "sp500": {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7404.2002,
-      "change": 59.4702,
-      "pct": 0.81,
-      "date": "2026-12-01",
+      "value": 7401.2598,
+      "change": -2.9404,
+      "pct": -0.04,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
     "nasdaq": {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "value": 24800.0508,
-      "change": 320.8398,
-      "pct": 1.311,
-      "date": "2026-12-01",
+      "value": 24689.0117,
+      "change": -111.0391,
+      "pct": -0.448,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
     },
     "dow": {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "value": 50935.3281,
-      "change": 111.5977,
-      "pct": 0.22,
-      "date": "2026-12-01",
+      "value": 51257.3203,
+      "change": 321.9922,
+      "pct": 0.632,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EDJI"
     },
     "russell": {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2766.0601,
-      "change": 14.8,
-      "pct": 0.538,
-      "date": "2026-12-01",
+      "value": 2781.239,
+      "change": 15.179,
+      "pct": 0.549,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ERUT"
     },
     "sox": {
       "name": "SOX 費城半導體",
       "symbol": "^SOX",
-      "value": 9883.1904,
-      "change": 444.4805,
-      "pct": 4.709,
-      "date": "2026-12-01",
+      "value": 9626.7979,
+      "change": -256.3926,
+      "pct": -2.594,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ESOX"
     },
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 19.26,
-      "change": -2.7,
-      "pct": -12.295,
-      "date": "2026-12-01",
+      "value": 18.38,
+      "change": -0.88,
+      "pct": -4.569,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 32.952,
-      "change": 0.0791,
-      "pct": 0.241,
+      "value": 32.966,
+      "change": 0.0931,
+      "pct": 0.283,
       "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -94,10 +94,10 @@
     "us10y": {
       "name": "美國10年債殖利率",
       "symbol": "^TNX",
-      "value": 5.054,
-      "change": 0.131,
-      "pct": 2.661,
-      "date": "2026-12-01",
+      "value": 5.076,
+      "change": 0.022,
+      "pct": 0.435,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ETNX"
     }
@@ -146,105 +146,126 @@
     {
       "name": "Nvidia",
       "symbol": "NVDA",
-      "value": 156.67,
-      "change": 4.12,
-      "pct": 2.701,
-      "date": "2026-12-01",
+      "value": 151.72,
+      "change": -4.95,
+      "pct": -3.16,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/NVDA"
     },
     {
       "name": "AMD",
       "symbol": "AMD",
-      "value": 463.7,
-      "change": 35.92,
-      "pct": 8.397,
-      "date": "2026-12-01",
+      "value": 457.75,
+      "change": -5.95,
+      "pct": -1.283,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/AMD"
     },
     {
       "name": "Broadcom",
       "symbol": "AVGO",
-      "value": 341.86,
-      "change": 17.56,
-      "pct": 5.415,
-      "date": "2026-12-01",
+      "value": 340.36,
+      "change": -1.5,
+      "pct": -0.439,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/AVGO"
     },
     {
       "name": "Micron",
       "symbol": "MU",
-      "value": 731.58,
-      "change": 41.12,
-      "pct": 5.955,
-      "date": "2026-12-01",
+      "value": 719.51,
+      "change": -12.07,
+      "pct": -1.65,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/MU"
     },
     {
       "name": "Microsoft",
       "symbol": "MSFT",
-      "value": 475.46,
-      "change": -11.74,
-      "pct": -2.41,
-      "date": "2026-12-01",
+      "value": 476.54,
+      "change": 1.08,
+      "pct": 0.227,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
-      "value": 97.3,
-      "change": 0.4,
-      "pct": 0.413,
-      "date": "2026-12-02",
+      "value": 97.9,
+      "change": 1.0,
+      "pct": 1.032,
+      "date": "2026-12-01",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
     },
     {
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
-      "value": 56.7,
-      "change": 0.7,
-      "pct": 1.25,
-      "date": "2026-12-02",
+      "value": 57.05,
+      "change": 1.05,
+      "pct": 1.875,
+      "date": "2026-12-01",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
     },
     {
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
-      "value": 23.02,
-      "change": 0.2,
-      "pct": 0.876,
-      "date": "2026-12-02",
+      "value": 22.9,
+      "change": 0.08,
+      "pct": 0.351,
+      "date": "2026-12-01",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
     },
     {
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
-      "value": 76.75,
-      "change": 0.45,
-      "pct": 0.59,
-      "date": "2026-12-02",
+      "value": 76.3,
+      "change": 0.0,
+      "pct": 0.0,
+      "date": "2026-12-01",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
     },
     {
       "name": "VOO Vanguard S&P500",
       "symbol": "VOO",
-      "value": 679.33,
-      "change": 6.49,
-      "pct": 0.965,
-      "date": "2026-12-01",
+      "value": 679.17,
+      "change": -0.16,
+      "pct": -0.024,
+      "date": "2026-12-02",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/VOO"
     }
   ],
   "news": [
+    {
+      "region": "台灣",
+      "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3Z4VDZRNDZQalVsM1FUUDNTV0RReTRBcjlaRVJZaXZnRnk2U05WcWhvQXBUdHMwRnI2cFVfYlpCMFJsWkpXUDlKb0ZVY3FKcGZmeEdlM1lyTkp5aThVeDVwZ05fdGoyVVN0VkJMUU1HaU14WmlDS2x4alNUcDlWbw?oc=5",
+      "source": "今周刊",
+      "published_at": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "region": "台灣",
+      "title": "台積電尾盤殺7568張賣單收平盤！ 台股上漲420點收41540點 - 台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByNi1kaC1WTWhrM1VMWUtURFdlUm5aMktTd3AtLVh1cloxNHQ2WGs3MkJsSjN2RmxNUnhYUEN1WHRoODhPM0VsbGIweThWU28wYmVuNGIwbw?oc=5",
+      "source": "台視新聞網",
+      "published_at": "2026-12-01T05:29:30+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "AI stocks rose for two consecutive days at month-end, with U.S. memory and optical communication stocks continuing to lead gains. The S&P 500 still posted a cumulative decline of 3% in November, while gold reversed from intraday highs to close lower. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHBXSFQ0Qi1DU19tNzVCckppTVVkQjhldzNHS1VXUmNCb3ZSNUFRQkVLWXJvVWdlbUVfTkd0ZjNsWVR4MU9NM19hd0tfRlFJYk1SdXQwTVFwN2lpOTNMT1JFMjhacUZnU2l1OUxjeTR3eHBPWGhTdjhjSlFkLTZScHlPUy11Ukd2LVFITW81cUF2WTV2UHNnN1ZSWQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-01T01:29:21+00:00"
+    },
     {
       "region": "美國",
       "title": "AI Bust Fears Are Overblown, Says Yardeni Research — Investors Overestimating Potential Economic Fallout - TradingView",
@@ -253,11 +274,18 @@
       "published_at": "2026-11-30T10:46:56+00:00"
     },
     {
-      "region": "美國",
-      "title": "TradingView上由CNBC TV18發佈的新聞，2026-11-28 — cnbctv:985c660e6094b:0 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zb05CaG9jLW1rLXdWZ3hQTnBVY0RYSlZaVVQ0dUhoY2JqVnJPWW92YTZXVkg4VElpTnVzVW05cmdGaDFpeHNzLXZlYlJfb2xqTDJwWjBQSVRqMUpjSC0yN3cwMDd1QQ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-28T05:26:15+00:00"
+      "region": "台灣",
+      "title": "外資終止連10賣！台股重返月線 三大法人買超529億、11月仍提款1.2兆 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ST1pZUm9BWW1fSHB0OUFNUGdSVDY2c1NzbGtaSXlDNVJIQ0MtRjBFOWRYXzRJX2VIYmQwVWFiUDdKNjdsa2RhNzRwLW16M1Rt0gFWQVVfeXFMTVE4TDczOTRHdE1ERk4xSVhxbVVCWDNrcnRBbE1CYnZVQnN2STlWbEdpOEFHcjZibWhGQmIyTHo5dUV3REZLcTlpbEFIdHpoRFdWWGVjV3c?oc=5",
+      "source": "UDN",
+      "published_at": "2026-11-30T07:24:04+00:00"
+    },
+    {
+      "region": "台灣",
+      "title": "台股狂飆1811點「史上第4大漲點」，外資終止連10賣，台積電聯發科欣興…29檔續航力必看 - 今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmFrbUIyODVUYmZyUVVfNmRBOGFaZDIwWjRqdnJYQm10T3JlbHhvOWI5czR3czJiQ0pBMjcyMFRVd0djRXNaMXZMZ1M3SWxaSUFmal80aVZIbUJXX0hnSk1IZkVwbUk3QUxBS1I3YWw5TjBUbXZZa0FDejVIdlcxNg?oc=5",
+      "source": "今周刊",
+      "published_at": "2026-11-30T07:23:00+00:00"
     },
     {
       "region": "美國",
@@ -265,47 +293,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQzlJWmVtTFNCMUtheGtVXzhrMUlubnRWNUNFUUFxSzItRG41V1RyVXQ5Wk1ZTXh6aXUxTTJ2MmJQZ2xRRmJFRW5BRDQ4eUx2SmdkSERxcHBjUjFpV2V2RmNJaXJ3YVZMTzhpay1lTXFXbTdiV2pHOF9ycDJHZHllRlBueEwydmdCbVlvSWtuMXhDWnIxbjVUUThTVUJMc3hUQ0V0TWhQSU9vNTdjdzYycFV4WEJmZENhVmRuTkhPX2w4QQ?oc=5",
       "source": "TradingView",
       "published_at": "2026-11-27T18:37:08+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Nasdaq opens 1.5% higher as US equities head for weekly gains despite volatility - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVXJKREltMXhqUDNZd2daQVdjY05UU1pPWFhtbG1IZnBZYjdLUUxiTFZHYXZLNnFNMkJreFFuMTVweEVkcGUybWNMbHU1NHg2WmJPMk82RGR6LVZtRl92LVp0d1VUQUxnbEg4Q2RWUnFpbm5kTGduMUE2cnE0WGo5N1FjbVNKVzg1VFlDeDNROWpvVmtMQVVTTjk3Ums3dWt1SlQ3NUVGZVI1VWNkb2o5U0U3U0VLWVBZSGpMNVQxRXUwOHJOcjhNS01CWkh2MWZq?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-27T14:44:49+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Shortened Week — SPCX, PANW, HPQ In Focus (UPDATED) - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdW9uVHVBTGVGWThBWHAydWE1bXZOMkh4TUdlQmZjMkFWU3VnaDVvVF80aFFQVG52SDRGNmF1X0dQMEgweTFVNkotYkJJS0ViTkVGNTVjak9HWk1zOXN0cEF1V183SndMMTFqSFZvYV9NY2g0emM1ckdUTFhkQWtKeXctd1J2cG44bVh4Uzl2Ml8zN1JfdU05YVdELTd4TG01aW5fY2g4bXRUN2JxN1RhVDQ2V2pyT1g4YmVSOGYyQVZxQVJHTGhvcEpNb092WWtKN0JkQ0laQUkwdmVnQnE3eWZoWW1wQVR1cXJvWWdHMzc2eU5BQVZOMUxyeXhjZGgxQWJNRFNPM2wzQURKQVJLYmM0MVdBTXNkNHhnQzdjWTJFajNxT1dn?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-27T13:29:57+00:00"
-    },
-    {
-      "region": "台灣",
-      "title": "台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzSWJISkg1RVpCSHBOc2p5RzlacG5za01QUUtHQi13QWZBNW5TVVdKVVREczh6S1dvQUxHdldwTHM0dF84WUo0T3h0QThDMWwz0gFWQVVfeXFMUHFCTWF6QW1qQ0dGUmZadmVIYVpON2huRm55enN0UzdjbjQ3Q2VHbU5Fem9CUkZTZWlXX2lSLU9XVDBfYzVBUzRCUFFfX0QtZGgxNWlPNEE?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-27T01:18:11+00:00"
-    },
-    {
-      "region": "台灣",
-      "title": "台股開高強彈逾950點！聯發科扛多頭大旗、台積電卻陷震盪 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sdERhU1Jhd1lkZlBlbGpybW5pRXBFTk9WcVc4RTl1X0tuQWYzcDhNd1ZEVkRUR213cERyUXB5cFNmME0zeGpUa2s2MUJrLTVQ0gFWQVVfeXFMTkI4M0plX2M4UG1wVm9mbXlUaWFkdk5mYzJ4QVJvbWZudTFQZXZsYVV6X3p3UUVpR0tMbHFpUVVtX2dfNUp0MEk5Z21XVGU1aWJqUzdHX2c?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-26T01:19:54+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Wall Street rebounds from day’s lows as bargain hunters step in; Dow gains, Nasdaq falls - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGRfR1p2R2NCdzJMWGU4VXlRVmZiYVZuc1FldGRWSEUzQ19vbWItamJmM2t4czNwRlZCbjZtaHZ0aU1tOHAtV1BQWjhsZ3BpaHFTQXhhVGZOMFVhT1l6MHF1WXk1RUxLdWd2NXpROHFLNmJqcUZKLWpEOHRBeklqXzV0a0tnLUE5WjJwQThUX2JEMDZQQUFpeHBndXA2dE9BeEl5Q0Yyd2tmTVF3NG1fUWwxOWNoZ3ZPX2FybTFRWGhaRks4cUdKVkJrU05CYk54dHcyRWtKVFNidmRWaExsYUZNamdZX2xlVUxOZzloZkcyVWc?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-25T23:51:20+00:00"
     }
   ],
   "risk": {
-    "level": "一般",
-    "score": 1,
+    "level": "偏高",
+    "score": 2,
     "signals": [
+      "SOX單日跌幅 ≥ 1%",
       "美國10年債 ≥ 5%"
     ],
     "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
