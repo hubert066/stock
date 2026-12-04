@@ -120,5 +120,10 @@
     "date": "2026-12-03",
     "session": "closing",
     "status": "ok"
+  },
+  {
+    "date": "2026-12-04",
+    "session": "opening",
+    "status": "ok"
   }
 ]
