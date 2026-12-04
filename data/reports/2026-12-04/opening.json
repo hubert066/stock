@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "session": "opening",
   "status": "ok",
-  "generated_at": "2026-12-04T09:58:15.134182+08:00",
-  "note": "規則式快報，非AI生成或回測模型。各市場來源日期不同；台股早盤採09:15前最後可用1分鐘K線，收盤採證交所官方資料。未取得的數值不補造。",
+  "generated_at": "2026-12-04T03:29:10.191Z",
+  "note": "延遲研究補充；原規則式報告產製於2026-12-04T09:58:15.134182+08:00，其09:15行情基準、風險規則及A/B/C門檻保留，原始版本可由Git歷史回讀。正式核心台股開盤42,348.64由NOWnews、經濟日報及鉅亨獨立報導佐證；09:15 42,000.08仍是單一Yahoo來源，非11:26即時；09:24公開觀測41,903.61。午前研究不計09:15事前預測驗證。",
   "prices": {
     "taiex": {
       "name": "TAIEX 加權指數",
@@ -14,7 +14,10 @@
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
       "source": "Yahoo Finance 盤中1分鐘K線（非官方、可能延遲）",
-      "url": "https://finance.yahoo.com/quote/%5ETWII"
+      "url": "https://finance.yahoo.com/quote/%5ETWII",
+      "open": 42348.64,
+      "high": 42466.63,
+      "previous_close": 42043.09
     },
     "sp500": {
       "name": "S&P 500",
@@ -63,13 +66,13 @@
     "sox": {
       "name": "SOX 費城半導體",
       "symbol": "^SOX",
-      "value": 10002.2939,
+      "value": 10002.29,
       "change": 375.4941,
-      "pct": 3.901,
+      "pct": 3.9,
       "date": "2026-12-03",
-      "source": "Yahoo Finance（非官方、可能延遲）",
-      "url": "https://finance.yahoo.com/quote/%5ESOX",
-      "asof": "來源交易日報價（非即時）"
+      "source": "Nasdaq官方；TradingKey及公開報導交叉核對",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/SOX?source=brokerage&source_caller=ui",
+      "asof": "12/03美東收盤"
     },
     "vix": {
       "name": "VIX",
@@ -78,9 +81,9 @@
       "change": 0.08,
       "pct": 0.435,
       "date": "2026-12-03",
-      "source": "Yahoo Finance（非官方、可能延遲）",
-      "url": "https://finance.yahoo.com/quote/%5EVIX",
-      "asof": "來源交易日報價（非即時）"
+      "source": "Cboe官方延遲現貨報價與原快照一致",
+      "url": "https://www.cboe.com/tradable-products/vix",
+      "asof": "12/03 Cboe現貨報價（延遲）"
     },
     "usd_twd": {
       "name": "USD/TWD",
@@ -89,7 +92,7 @@
       "change": -0.0157,
       "pct": -0.048,
       "date": "2026-12-04",
-      "source": "Yahoo Finance（非官方、可能延遲）",
+      "source": "原Yahoo單一來源；時點不明，非銀行牌告或官方成交價",
       "url": "https://finance.yahoo.com/quote/TWD%3DX",
       "asof": "來源交易日報價（非即時）"
     },
@@ -97,18 +100,18 @@
       "name": "美國10年債殖利率",
       "symbol": "^TNX",
       "value": 5.076,
-      "change": 0.0,
-      "pct": 0.0,
+      "change": null,
+      "pct": null,
       "date": "2026-12-03",
-      "source": "Yahoo Finance（非官方、可能延遲）",
+      "source": "原Yahoo ^TNX快照；WSJ/Tradeweb盤中約5.077%，非同一時點",
       "url": "https://finance.yahoo.com/quote/%5ETNX",
       "asof": "來源交易日報價（非即時）"
     },
     "tsmc": {
       "name": "台積電",
       "symbol": "2330.TW",
-      "value": 2320.0,
-      "change": -5.0,
+      "value": 2320,
+      "change": -5,
       "pct": -0.215,
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
@@ -120,8 +123,8 @@
     {
       "name": "台積電",
       "symbol": "2330.TW",
-      "value": 2320.0,
-      "change": -5.0,
+      "value": 2320,
+      "change": -5,
       "pct": -0.215,
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
@@ -131,8 +134,8 @@
     {
       "name": "聯發科",
       "symbol": "2454.TW",
-      "value": 4070.0,
-      "change": 65.0,
+      "value": 4070,
+      "change": 65,
       "pct": 1.623,
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
@@ -142,8 +145,8 @@
     {
       "name": "台達電",
       "symbol": "2308.TW",
-      "value": 1255.0,
-      "change": 20.0,
+      "value": 1255,
+      "change": 20,
       "pct": 1.619,
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
@@ -154,7 +157,7 @@
       "name": "鴻海",
       "symbol": "2317.TW",
       "value": 226.5,
-      "change": -1.0,
+      "change": -1,
       "pct": -0.44,
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
@@ -274,8 +277,8 @@
     {
       "name": "廣達",
       "symbol": "2382.TW",
-      "value": 275.0,
-      "change": -4.0,
+      "value": 275,
+      "change": -4,
       "pct": -1.434,
       "date": "2026-12-04",
       "asof": "09:15 台北，1分鐘K線結束",
@@ -368,7 +371,118 @@
       "published_at": "2026-12-02T14:42:02+00:00"
     }
   ],
-  "sectors": [],
+  "sectors": [
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "pct": 1.84,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "原物料",
+      "symbol": "XLB",
+      "pct": 1.24,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "工業",
+      "symbol": "XLI",
+      "pct": 0.83,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "公用事業",
+      "symbol": "XLU",
+      "pct": 0.34,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "房地產",
+      "symbol": "XLRE",
+      "pct": 0.23,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "必需消費",
+      "symbol": "XLP",
+      "pct": 0.03,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "非必需消費",
+      "symbol": "XLY",
+      "pct": -0.49,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "醫療保健",
+      "symbol": "XLV",
+      "pct": -0.72,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "pct": -1.07,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "pct": -1.27,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    },
+    {
+      "name": "通訊服務",
+      "symbol": "XLC",
+      "pct": -1.75,
+      "value": null,
+      "date": "2026-12-03",
+      "source": "Sector Pulse（Yahoo來源），Analytic Financials約數佐證",
+      "url": "https://ta-sector-pulse.web.app/us/",
+      "asof": "美東收盤"
+    }
+  ],
   "risk": {
     "level": "一般",
     "score": 1,
@@ -377,9 +491,9 @@
     ],
     "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
   },
-  "headline": "台股早盤｜下跌，留意科技股與風險訊號",
-  "summary": "台股早盤指數 42,000.08；相較前收 -0.10%。 下方新聞為Google News RSS原始標題，內容未獨立查核。",
-  "thesis": "規則式市場觀察：短線漲跌與中期趨勢需分開判斷。",
+  "headline": "台股開高逾300點後翻黑，費半強彈未能全面傳導",
+  "summary": "12/04台股開盤42,348.64，盤初高42,466.63，09:15原快照42,000.08，中央社09:24觀測41,903.61；昨收42,043.09。費半12/03收10,002.29、漲3.90%，台股金融與權值股分化。",
+  "thesis": "短線開高回落顯示買盤承接尚不穩定；半導體反彈不等於台股全面轉強。",
   "factors": [
     {
       "title": "半導體動能",
@@ -396,6 +510,21 @@
     {
       "title": "匯率訊號",
       "text": "USD/TWD 32.947（2026-12-04）。匯率變動不等同外資實際買賣超。"
+    },
+    {
+      "title": "午前復盤：開高走低",
+      "text": "兩個獨立來源確認開盤42,348.64，較昨收漲305.55點；盤初高42,466.63，09:24觀測41,903.61，較盤初高回落563.02點。09:15原快照仍屬單一來源。",
+      "url": "https://money.udn.com/money/story/5612/9919504?from=udnamp-referralnews_ch1001artbottom"
+    },
+    {
+      "title": "市場風險與分化（延遲研究）",
+      "text": "費半漲3.90%，NVIDIA跌0.76%；金融股承壓，10年債殖利率約5.08%，週五美國就業報告增加事件風險。原規則風險等級及分數保留；新增定性判斷為偏高波動風險。",
+      "url": "https://money.udn.com/money/story/5607/9919470?from=edn_newestlist_rank"
+    },
+    {
+      "title": "產業ETF與資料日期",
+      "text": "12/03產業ETF 6漲5跌；科技領漲，通訊服務偏弱。原watchlist美股多為12/02，不能視為12/03收盤。",
+      "url": "https://ta-sector-pulse.web.app/us/"
     }
   ],
   "scenarios": [
@@ -422,5 +551,67 @@
       "upper": 41790.08
     }
   ],
-  "validation": {}
+  "validation": {
+    "scenario": "不計正式事前命中",
+    "text": "保留09:58生成的原規則門檻及基準；午前新增內容不回填為09:15預測。"
+  },
+  "scheduled_at": "2026-12-04T09:15:00+08:00",
+  "production": "manual_source_checked",
+  "sources": [
+    {
+      "id": "review0",
+      "url": "https://money.udn.com/money/story/5607/9919470?from=edn_newestlist_rank"
+    },
+    {
+      "id": "review1",
+      "url": "https://www.nownews.com/amp/news/6898081"
+    },
+    {
+      "id": "review2",
+      "url": "https://money.udn.com/money/story/5612/9919504?from=udnamp-referralnews_ch1001artbottom"
+    },
+    {
+      "id": "review3",
+      "url": "https://news.cnyes.com/news/id/6680103"
+    },
+    {
+      "id": "review4",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/SOX?source=brokerage&source_caller=ui"
+    },
+    {
+      "id": "review5",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
+    },
+    {
+      "id": "review6",
+      "url": "https://www.techflowpost.com/en-US/article/35926/us-stocks-dec-4-philly-semi-up-3-9pct-cyber-stocks-soar-dow-ends-7-streak"
+    },
+    {
+      "id": "review7",
+      "url": "https://ta-sector-pulse.web.app/us/"
+    },
+    {
+      "id": "review8",
+      "url": "https://byliem.com/en/heatmap/us/2026-12-03"
+    },
+    {
+      "id": "review9",
+      "url": "https://analyticfinancials.com/news/industries/2026-12-03/"
+    },
+    {
+      "id": "review10",
+      "url": "https://www.cboe.com/tradable-products/vix"
+    },
+    {
+      "id": "review11",
+      "url": "https://www.wsj.com/finance/long-term-jgb-yields-rise-as-ai-stocks-gain-748b3ca9"
+    }
+  ],
+  "warnings": [
+    "原09:15加權及台股個股、ETF快照均為單一Yahoo來源；開盤與高點已獨立來源核對。",
+    "原watchlist美股多為12/02，未冒充12/03；未逐一更新。",
+    "11大ETF漲跌幅完整，Sector Pulse與ByLiem同為Yahoo來源，Analytic Financials僅約數佐證；XLE另有-1.29%差異。",
+    "USD/TWD時點未確認；US10Y不同報價口徑；未取得11:26即時加權。",
+    "版號未核實，省略。"
+  ]
 }
