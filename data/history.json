@@ -1564,7 +1564,7 @@
     }
   },
   {
-    "generated_at": "2026-12-04T02:14:03.412849+00:00",
+    "generated_at": "2026-12-04T06:17:22.960602+00:00",
     "coverage": {
       "taiex": "2026-12-03",
       "sp500": "2026-12-03",
@@ -1617,8 +1617,8 @@
       "russell": {
         "name": "Russell 2000",
         "symbol": "^RUT",
-        "value": 2778.6965,
-        "change": -2.5435,
+        "value": 2778.7,
+        "change": -2.54,
         "pct": -0.091,
         "date": "2026-12-03",
         "source": "Yahoo Finance（非官方、可能延遲）",
@@ -1627,9 +1627,9 @@
       "sox": {
         "name": "SOX 費城半導體",
         "symbol": "^SOX",
-        "value": 10002.2939,
-        "change": 375.4941,
-        "pct": 3.901,
+        "value": 10002.29,
+        "change": 375.4902,
+        "pct": 3.9,
         "date": "2026-12-03",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5ESOX"
@@ -1647,9 +1647,9 @@
       "usd_twd": {
         "name": "USD/TWD",
         "symbol": "TWD=X",
-        "value": 32.95,
-        "change": -0.0127,
-        "pct": -0.039,
+        "value": 32.993,
+        "change": 0.0303,
+        "pct": 0.092,
         "date": "2026-12-04",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/TWD%3DX"
