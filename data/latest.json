@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-08T21:34:18.113108+00:00",
+  "generated_at": "2026-12-09T12:42:21.453467+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
-    "taiex": "2026-12-08",
+    "taiex": "2026-12-09",
     "sp500": "2026-12-08",
     "sox": "2026-12-08",
-    "vix": "2026-12-08",
-    "usd_twd": "2026-12-08",
+    "vix": "2026-12-09",
+    "usd_twd": "2026-12-09",
     "us10y": "2026-12-08"
   },
   "prices": {
     "taiex": {
       "name": "TAIEX 加權指數",
       "symbol": "TAIEX",
-      "value": 38976.81,
-      "change": 90.53,
-      "pct": 0.233,
-      "date": "2026-12-08",
+      "value": 38633.29,
+      "change": -343.52,
+      "pct": -0.881,
+      "date": "2026-12-09",
       "source": "臺灣證券交易所（官方）",
       "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
     },
@@ -34,8 +34,8 @@
     "nasdaq": {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "value": 24026.1055,
-      "change": 200.0664,
+      "value": 24026.1094,
+      "change": 200.0703,
       "pct": 0.84,
       "date": "2026-12-08",
       "source": "Yahoo Finance（非官方、可能延遲）",
@@ -54,8 +54,8 @@
     "russell": {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2716.4946,
-      "change": -8.7654,
+      "value": 2716.49,
+      "change": -8.77,
       "pct": -0.322,
       "date": "2026-12-08",
       "source": "Yahoo Finance（非官方、可能延遲）",
@@ -64,8 +64,8 @@
     "sox": {
       "name": "SOX 費城半導體",
       "symbol": "^SOX",
-      "value": 8933.8232,
-      "change": -58.0264,
+      "value": 8933.8203,
+      "change": -58.0293,
       "pct": -0.645,
       "date": "2026-12-08",
       "source": "Yahoo Finance（非官方、可能延遲）",
@@ -74,20 +74,20 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 21.83,
-      "change": -1.43,
-      "pct": -6.148,
-      "date": "2026-12-08",
+      "value": 22.64,
+      "change": 0.81,
+      "pct": 3.71,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 32.954,
-      "change": -0.0858,
-      "pct": -0.26,
-      "date": "2026-12-08",
+      "value": 33.013,
+      "change": 0.0482,
+      "pct": 0.146,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
     },
@@ -106,40 +106,40 @@
     {
       "name": "台積電",
       "symbol": "2330.TW",
-      "value": 2140.0,
-      "change": -120.0,
-      "pct": -5.31,
-      "date": "2026-12-07",
+      "value": 2120.0,
+      "change": -10.0,
+      "pct": -0.469,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2330.TW"
     },
     {
       "name": "聯發科",
       "symbol": "2454.TW",
-      "value": 3725.0,
-      "change": -125.0,
-      "pct": -3.247,
-      "date": "2026-12-07",
+      "value": 3605.0,
+      "change": -170.0,
+      "pct": -4.503,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2454.TW"
     },
     {
       "name": "台達電",
       "symbol": "2308.TW",
-      "value": 1080.0,
-      "change": -120.0,
-      "pct": -10.0,
-      "date": "2026-12-07",
+      "value": 1040.0,
+      "change": -35.0,
+      "pct": -3.256,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2308.TW"
     },
     {
       "name": "鴻海",
       "symbol": "2317.TW",
-      "value": 214.0,
-      "change": -9.0,
-      "pct": -4.036,
-      "date": "2026-12-07",
+      "value": 215.5,
+      "change": -1.5,
+      "pct": -0.691,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2317.TW"
     },
@@ -196,40 +196,40 @@
     {
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
-      "value": 91.65,
-      "change": -4.75,
-      "pct": -4.927,
-      "date": "2026-12-07",
+      "value": 90.45,
+      "change": -0.85,
+      "pct": -0.931,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
     },
     {
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
-      "value": 53.0,
-      "change": -2.9,
-      "pct": -5.188,
-      "date": "2026-12-07",
+      "value": 52.5,
+      "change": -0.5,
+      "pct": -0.943,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
     },
     {
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
-      "value": 22.6,
-      "change": -0.25,
-      "pct": -1.094,
-      "date": "2026-12-07",
+      "value": 22.34,
+      "change": -0.15,
+      "pct": -0.667,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
     },
     {
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
-      "value": 75.65,
-      "change": -0.5,
-      "pct": -0.657,
-      "date": "2026-12-07",
+      "value": 75.0,
+      "change": -0.4,
+      "pct": -0.531,
+      "date": "2026-12-09",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
     },
@@ -247,6 +247,13 @@
   "news": [
     {
       "region": "美國",
+      "title": "U.S. Stocks Close | On the Eve of the Fed Decision, the Three Major Indices V-Bottomed and Closed Higher; Cybersecurity Stocks Strengthen Again, with Fortinet Up 10% and CrowdStrike Gaining Nearly 5%; NVIDIA Posts Fifth Consecutive Decline; U.S. Trea - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUxuajVXbmRlSUdiLXZvTzRkemhHRUF3UHR1Rmh4WWJsQk51ZkNqSVloRjVIeFU5d0VuMEV5ZWItS25zdk94TTdlR2dSdVlvenBLZzRtM0lLMVhfUmVxQVd3VHJvNmJITG5vSk51dDZMS2NjMUpXSXhUaHJPbG9xd1VhSlVXamNGa2t3VUk5Q21ta0E?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-08T23:04:48+00:00"
+    },
+    {
+      "region": "美國",
       "title": "Technology stocks led the decline in the Nasdaq Composite, with Tesla falling more than 10%, the semiconductor index dropping 4%, memory chip stocks plunging, and Bitcoin rebounding. - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzhsSGpNX0taN1pBNWw5ZkxQV0tZWF9Db2pZUkxsTEprMmdJTFdDNWVSeG0xVVJwTi1ycnJZYlVWUnRTWFhLMEdfcndDRGJtLTFNZmdmaURMeFFneGl3ZXkxeWlLeXI3OVhSMGVOVFJMVlVaQUdEalFQV0lQZlk5TkFBX052NDMxaTZuaWVtczlXMnUtRG9sQzl4elB5TThZaUhFcm9TTEE?oc=5",
       "source": "富途牛牛",
@@ -254,10 +261,10 @@
     },
     {
       "region": "美國",
-      "title": "Nasdaq extends losses, ends -1.5% as tech stocks' rout persists - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMHF5TGNUSzAwdTlFbHJhQWFfR3g3X1JGMVVZNFlMNzA1Vi1wQUlzV19CN1BBdTVRc3Q5RnhYOU9aU0IwU2xTb1J6VmtvWXhkODBSejFlaW5iajFQWmlXUkpNTHBaY3FoVy1mR2hPTUhrUHduTzhoLTJkV3Vza0tfVjNxWGVSY05aeGRPNDJxdlhQR2NTaXFELVprS01jYVYyU01xM3o5elhfWVZfaTFiOElBV2R4cTRYaGJtXzl3?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-07T21:12:08+00:00"
+      "title": "Taiwan Semiconductor (TSM) - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNVdPZnVPWm4tdzlTdHRqOTZYT3lFd3JTUnZFQnAtYUV3ZEtvNERjcDgzRHFLV0MzcGFvRTNkSWoxbzlVbUhXb3czRTMxczhROGZ6OUZSWEVWV2JWdVpxVG4taVVsdDMxdVNuLUxHY3JPMFVwNmI5cHZ3aWhSYUxoX0gyTnlpVnd2WWhkc3lRVnZtZm93Zkx6UnVfN25VMEEzX2VnV05CcnJFUHM2aWRzTFJMbFFCb2hUcHdlVkhMVWtPTjdiQ0lCZWpTQjNYOEZDZGtCWkFxc1lIVm9Xc29wS3VUbnNQdUs3azZ6RDh3Y2tJV2RvTXJSX2xiajBmWU1TN0ZwZ2VmbVlKajEzT01ZcWU3NWFBUTk0MWdMc09qUENLbjlScXdZZ0trRjNhUlU?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-07T21:00:00+00:00"
     },
     {
       "region": "美國",
@@ -283,10 +290,11 @@
   ],
   "risk": {
     "level": "偏高",
-    "score": 2,
+    "score": 3,
     "signals": [
       "VIX ≥ 20",
-      "美國10年債 ≥ 5%"
+      "美國10年債 ≥ 5%",
+      "USD/TWD ≥ 33"
     ],
     "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
   },
