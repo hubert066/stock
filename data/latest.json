@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-10T15:20:51.614630+00:00",
+  "generated_at": "2026-12-10T15:37:32.671659+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-10",
@@ -24,9 +24,9 @@
     "sp500": {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7173.0098,
-      "change": -85.0601,
-      "pct": -1.172,
+      "value": 7146.6099,
+      "change": -111.46,
+      "pct": -1.536,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -34,9 +34,9 @@
     "nasdaq": {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "value": 23835.582,
-      "change": -227.7988,
-      "pct": -0.947,
+      "value": 23725.4961,
+      "change": -337.8848,
+      "pct": -1.404,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
@@ -44,9 +44,9 @@
     "dow": {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "value": 49888.0781,
-      "change": -847.0938,
-      "pct": -1.67,
+      "value": 49744.9805,
+      "change": -990.1914,
+      "pct": -1.952,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -54,9 +54,9 @@
     "russell": {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2693.0396,
-      "change": -41.8206,
-      "pct": -1.529,
+      "value": 2692.7788,
+      "change": -42.0813,
+      "pct": -1.539,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -64,9 +64,9 @@
     "sox": {
       "name": "SOX 費城半導體",
       "symbol": "^SOX",
-      "value": 9034.332,
-      "change": -193.8076,
-      "pct": -2.1,
+      "value": 9009.3486,
+      "change": -218.791,
+      "pct": -2.371,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ESOX"
@@ -74,9 +74,9 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 21.75,
-      "change": 1.02,
-      "pct": 4.92,
+      "value": 22.24,
+      "change": 1.51,
+      "pct": 7.284,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.046,
-      "change": 0.0853,
-      "pct": 0.259,
+      "value": 33.05,
+      "change": 0.0893,
+      "pct": 0.271,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -94,9 +94,9 @@
     "us10y": {
       "name": "美國10年債殖利率",
       "symbol": "^TNX",
-      "value": 4.961,
-      "change": 0.024,
-      "pct": 0.486,
+      "value": 4.949,
+      "change": 0.012,
+      "pct": 0.243,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -146,9 +146,9 @@
     {
       "name": "Nvidia",
       "symbol": "NVDA",
-      "value": 128.47,
-      "change": -4.35,
-      "pct": -3.275,
+      "value": 127.65,
+      "change": -5.17,
+      "pct": -3.892,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/NVDA"
@@ -156,9 +156,9 @@
     {
       "name": "AMD",
       "symbol": "AMD",
-      "value": 424.46,
-      "change": -13.39,
-      "pct": -3.058,
+      "value": 420.53,
+      "change": -17.32,
+      "pct": -3.956,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/AMD"
@@ -166,9 +166,9 @@
     {
       "name": "Broadcom",
       "symbol": "AVGO",
-      "value": 331.395,
-      "change": 15.025,
-      "pct": 4.749,
+      "value": 328.43,
+      "change": 12.06,
+      "pct": 3.812,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/AVGO"
@@ -176,9 +176,9 @@
     {
       "name": "Micron",
       "symbol": "MU",
-      "value": 744.62,
-      "change": 5.54,
-      "pct": 0.75,
+      "value": 746.9,
+      "change": 7.82,
+      "pct": 1.058,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/MU"
@@ -186,9 +186,9 @@
     {
       "name": "Microsoft",
       "symbol": "MSFT",
-      "value": 456.4599,
-      "change": -1.4301,
-      "pct": -0.312,
+      "value": 453.8497,
+      "change": -4.0403,
+      "pct": -0.882,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/MSFT"
@@ -236,15 +236,86 @@
     {
       "name": "VOO Vanguard S&P500",
       "symbol": "VOO",
-      "value": 658.405,
-      "change": -7.675,
-      "pct": -1.152,
+      "value": 655.909,
+      "change": -10.171,
+      "pct": -1.527,
       "date": "2026-12-10",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/VOO"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "region": "美國",
+      "title": "Equities: US tech diverges as Asian stocks rise - Deutsche Bank - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkVQcGl4MWR2aXcwaXN4SzYzLVpXYldCM1FHV2Z2elg1cVhjeWFGTVR0RDhpbmtQYTRxczFqYl9Rd20xb2ZMc2FxLWZMX095OVIzR212ajJvNmpIZmgtUFJpVzFiQjVoQXUxUnNLeDRJWXpDcmstV3pHajRxd0s4QjRzTGFiRENJX04wUjNFdUhNYkRWVDQxRzZMbEVxMkdhX2p2SjlJTE5zb3IxSnhENDNMazYwUnFHelBzTlRJd0JlSy1ObkNVSUFYbw?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-10T08:00:36+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "NQ: Nasdaq Futures Slide 1% as Traders Digest Fed Hike, Two More Penciled In for 2027 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSGVOeTBiT3EyN0o2ZkFWUDZSZkxKV0hwUTBoVUtUbi1YaS1lVUZ0cVZSRXdRMC03ZmkyVXZfME51VkNKRUlBZzVIYXVpemwwa0RHRUxlSFN6Q09Wd211My1mSWFVMDZjcUxJMWVPaWt2RkJNbXF1eWN3ZE9FbzNMWDNCbWxGWmZHN2dZZTVfREt2dU0wWjJibm0wNXJsM0tUZXdRMTB3em9qUUtBYmk1SFRxOURmb0p6VXg4YnEtdGlmY28xLWVMaEdlY0JBUnZ1ZXV0UU1WYW16a0E?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-10T07:24:42+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin - Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNN2t4ZTdmMjdJam4tRmtNZERnZ09Od0pRcmZtN2VzejA5ZkdVMEdVeUx2UzNWYV8wcGZOMzBweVhHR2JnQ2YyVkVuRVd3QQ?oc=5",
+      "source": "Longbridge",
+      "published_at": "2026-12-09T17:27:06+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Dow futures plunge ahead of Fed decision: 5 things to know before Wall Street opens - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGxtU28xb1JRRy04M3VEOFNNdVdaZWN4WUtFS3R1a3pkOUR2NnBVQTNjbUpCRGJCOGp3MGVYbG1zREw0M0JZRnlzQnFVT2pqTTN6X3Y3YUdXMm9vYkhheWM0YXh5eXE0U2pJRXFTOUd0eUF3c2xBQzBHTmN3TmdnVi15SHkxckg5RXI0RFZ3bTl2Ny15QU5jT19CTFpQUTgzZUswbE1MVEZaRWw0WThKamlkNEwyalNpTFBYcmVya2JXV19VZzVrYVp1LXB1S1BDcXJwbA?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-09T11:36:00+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "ES: S&P 500 Futures Slip as Wall Street Braces for Fed Rate Decision. Priced In? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR0syd251RldVUmdxZEpYV0piOFRwTnBxSVplNVZWbWV0dGMxMFFXcm5BS0Q0ZjgzRjd5Y1FabjNwUXZLc3BkSWVEZDN3LWQwNjJoRzBtRi1SR0tGbjdTYlJDT2tsMUFtUGNFeUQwNTlVWU1ReUt4UVoydFZOcWlvd09OVGpzLXY1RWFNcGhDeVpVVXplNHNWdHVRclFYOEFqV1ZMNTYxR2NPc181Z0RSWUIxLW9vNlpRaGswa25pWGJibFgwT1pWLVVCUDVMby1xNEUwQw?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-09T07:58:10+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Dow opens 154 points higher as Nvidia leads tech rebound - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUJVMGJkTFpxSVNYaDRXVDIzUkROaUJYUjZabnRXMzZVb2NmZE9XZ1FyNWJyOElXWXZwa3NLbjZESzRGVXEtbjd0VGNzR0l3SklhdGZocV9kNEgxYmFWM0NCSlNGcGlTMGZQZkp0bTFTQk1iT08wdldMdi1VUXQ5V21GS0tRaW15QTh4UW1hM3liSHBYT3Y3eXNSOEdWQU5MNmtBS0VIV1FwY1dOazJJVFFR?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-08T14:42:31+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "US stock market today: 5 things to know before the opening bell - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1NKdGhlNkNiYVBjVkhXMXF6N2poMkJEdzkxMURJREdaZkplUk14eGJ2bGlsWGJPQk1FWmR1MXNZUG5MYWYtMV90c0phdXVvZW9WdnQ0THRFV09DMHZRWjI3ZG1MSEg4eE5sT2ZPVGxHb3QxdlhEWmQyM0ZZenFIR2RjYW9xbjNTaU5lZnVaa1Byd1BNck1GUmxJSFhicm1aN19vY2ZMVVZBajdJaVRYT3lmNF90Mk5mQkE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-08T10:52:10+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Taiwan Semiconductor (TSM) - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNVdPZnVPWm4tdzlTdHRqOTZYT3lFd3JTUnZFQnAtYUV3ZEtvNERjcDgzRHFLV0MzcGFvRTNkSWoxbzlVbUhXb3czRTMxczhROGZ6OUZSWEVWV2JWdVpxVG4taVVsdDMxdVNuLUxHY3JPMFVwNmI5cHZ3aWhSYUxoX0gyTnlpVnd2WWhkc3lRVnZtZm93Zkx6UnVfN25VMEEzX2VnV05CcnJFUHM2aWRzTFJMbFFCb2hUcHdlVkhMVWtPTjdiQ0lCZWpTQjNYOEZDZGtCWkFxc1lIVm9Xc29wS3VUbnNQdUs3azZ6RDh3Y2tJV2RvTXJSX2xiajBmWU1TN0ZwZ2VmbVlKajEzT01ZcWU3NWFBUTk0MWdMc09qUENLbjlScXdZZ0trRjNhUlU?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-07T21:00:00+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHBCamtZR0pEbXBFRlpza2NTUVpWbS12ckdpTUJKcE1ucFFtVEY1dEdjbVkzNW0yaGxqU0ppeXJaUC1BczdIdUo2NkRoNnNrQmFFYjhKaFpOZmlDOERPTTZVT2pjMHlDaVc4ckxYcGFVcllfN1hlMU81aThIZ3RlaHRLQnRQd1FKQU5hWEUtN1pRd0cwSkJtN3JMNERYSWRpdmxpVEw1b0ZKd0ZuOTBGWjRqaWtkRElRd3F5MVp4Z1FvdWotTlpn?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-07T14:44:23+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Nasdaq falls 2.4% as Nvidia plunges 8% on delayed filing report - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2ZjWjVvLU42UEk3eGNnRWctd3l5R1ZCNm5hWlZjWXVzcF9fMElrbm04QTIxSGpham9YZ2NnNWdxcEtua3FBYXl6emV1ZnZqOEhfUV9oZ25DOWs4RE1hWWNGdTdlajY0RjJabEUtX3ZGZmRCY282OTdkZ1FzN1VtVTRCMFNxTVNLNzhlckZRNzJXY1RoOFYtcjZJdnJnM2dzZEdtRzhnSTRNVVJ4UVlvOF8tMFc3bkJC?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-04T21:20:01+00:00"
+    }
+  ],
   "risk": {
     "level": "偏高",
     "score": 3,
@@ -255,8 +326,6 @@
     ],
     "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
   },
-  "warnings": [
-    "新聞RSS暫無可用資料"
-  ],
+  "warnings": [],
   "methodology": "僅最近完成交易日收盤與可能延遲行情；新聞為來源原始標題。ChatGPT每日對話不會自動同步。"
 }
