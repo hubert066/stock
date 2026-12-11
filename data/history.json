@@ -2467,13 +2467,13 @@
     }
   },
   {
-    "generated_at": "2026-12-10T21:16:41.215372+00:00",
+    "generated_at": "2026-12-11T02:53:36.425006+00:00",
     "coverage": {
       "taiex": "2026-12-10",
       "sp500": "2026-12-10",
       "sox": "2026-12-10",
       "vix": "2026-12-10",
-      "usd_twd": "2026-12-10",
+      "usd_twd": "2026-12-11",
       "us10y": "2026-12-10"
     },
     "prices": {
@@ -2520,8 +2520,8 @@
       "russell": {
         "name": "Russell 2000",
         "symbol": "^RUT",
-        "value": 2653.0227,
-        "change": -81.8374,
+        "value": 2653.0259,
+        "change": -81.8342,
         "pct": -2.992,
         "date": "2026-12-10",
         "source": "Yahoo Finance（非官方、可能延遲）",
@@ -2540,9 +2540,9 @@
       "vix": {
         "name": "VIX",
         "symbol": "^VIX",
-        "value": 26.38,
-        "change": 5.65,
-        "pct": 27.255,
+        "value": 26.23,
+        "change": 5.5,
+        "pct": 26.532,
         "date": "2026-12-10",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -2550,10 +2550,10 @@
       "usd_twd": {
         "name": "USD/TWD",
         "symbol": "TWD=X",
-        "value": 33.055,
-        "change": 0.0943,
-        "pct": 0.286,
-        "date": "2026-12-10",
+        "value": 33.087,
+        "change": 0.088,
+        "pct": 0.267,
+        "date": "2026-12-11",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/TWD%3DX"
       },
