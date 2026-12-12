@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-11T22:20:03.567955+00:00",
+  "generated_at": "2026-12-12T02:50:21.347764+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-11",
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.043,
-      "change": 0.044,
-      "pct": 0.133,
+      "value": 33.0366,
+      "change": 0.0376,
+      "pct": 0.114,
       "date": "2026-12-11",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -254,17 +254,17 @@
     },
     {
       "region": "美國",
+      "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNSHdjQVBUMFR2bDVvR2hpOGZncUt1R2Vvbm91QVhWSndiekhEa2RQZW9xeHFQcmlHcWtUcnNKS05kSXBFWDc4SElKTnNvUXVKc0ZWYTVYUThrSFJOcDhHaG1lbFpzd00zYkdVbkwtYWc1eEpMb01laGpSNWZlcElZZG9IQUZqTXNjdzZhLTRqNVNBbFhSdndSMVFEUnNGbUc2Y1dJbE9HYUowcWZSaWp2RVg5cXhZM254M0hsSjhMX2dMcFRNWldyNXhBTkRNWG1wa3dBQ19RRF9kaEhYWVNXamQ4VlpkRkg3cnEtY0U1X25JbTRUXzZlc2Vzc2NTZnU3MXNleWRsenhUdWQwN2NwejNKelF4MUdtNVJxRVZfSjhJSkJyWHdwWmY0RjdkbHA1UE5KWWh3?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-11T03:56:48+00:00"
+    },
+    {
+      "region": "美國",
       "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNTFsX1BhMjlaYmlZN0pOWWNyS2g1Tlo0WXNuTzJpejFDLVdsUVZxYmhGTFhNTG40SWtmUF9UNnBoSGFzNjY3QUpMd2stUVZxRzJZNGltcU9DakJJYk9hcENvX19CTFBqSzhBWUg4cnd2OHQyZDFiWjN1R1F2dk1PeUxZbkRtdkRCQXRPaDhlX3dhUnJ1R3AxSHdrTFZ3cHdNNkU5VmNGZzdWZ3otT3VWendtS3VSMnpyWU5nbDkzZDkwRFRzcGRxSWt6MTc5bnFvNkNkWWxYcHJtX3YzWkJNdGhzY1BrNWI1OTVkRWdCZUZwZlQ3czhtTlIzUWh4M2E1RFkxT0lSdGdhaHlhRjJJMS1RY3ZaMzFQaGRKN19BbU5kQ28?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-11T01:26:34+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Dow Jones plunges 1,595 points as AI financing fears and inflation weigh on stocks - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQXA1ZjZjaDFGZ2RUZzJZczJXS1c1QzQ0UlE2c0V1RDRoMzBDM2o5a3VvOUhDanRCNUtFek01T1Yyek1RSWdlNGFEVGhIVF9RZXdEOU5KRXcyY0Z0NDhRcWl3MzVpYUlsZDNNZVZDcVBwZ1AwQXFGZWM2enZpZDZ4clduVkpmVHYwMTVNYmVDSC01SkZldFlUV09HV3FFdkhaZ0RzLTNMdmVsREQ2eDcxMG9HQmtmYlFqSjUzU25EQlhDTnRnNkVZOGFXNXFwZE1lS0hTWg?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-10T21:18:46+00:00"
     },
     {
       "region": "美國",
@@ -279,6 +279,13 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTk2bVF3U1hRaUgxMUUyZ3FmcWtOUjYtYlRObmZuUnduUnJmRmtZYzh4UXZwWmcwXzdJQUlRVGtFX3V3cDRSR2NYdnNRTzZfX1phZy1lUzJPMzIxYldqMHV4QnZHVV9GaHJmVTdVQlJ0ZWZOQWR3YmtrR3JJM0RXQWZOajFzYV8weFdEeExpTnNaNUtRUDlRTzR2TFUzRTQ2LWhPbDZvcnluc1pWc0d6ZnlQa2g3QXJ6OHAyVWNB?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-10T10:45:27+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMExWZWcxQ1RVb0tFOFNiSmtKQnIyLWpxdno5ZXlnbVV6MGhiajVOS3lzVmItbG1SM0xsT2dqNm1OQ05VVnJidVpCUldpUzhYLUtiVTRMNzJzQVlvU2YxWmpYZFBha2VYVUN2V1pmZ3ZyVk1yZTBwZUtCdldYZFNBdGpFVHd0bVdhRDJLYWh2ZTZaakZocm1FT2pfTy0?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-10T10:43:43+00:00"
     },
     {
       "region": "美國",
@@ -317,10 +324,10 @@
     },
     {
       "region": "美國",
-      "title": "S&P 500 Index (.SPX) - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNbVVnTWFKbEFRejlFX01ZclFHWXp4bHRueVlUUmlMQnJHcV9tRGVLSnNacUh3aHdvck1tWWNsQXc3Z3hjUExBSWRjaERLYXRIUTNVX1R2S1dRRlk2NVUtQ2JhSHpqZFNCN3RRc1NjdVl0UndvM1JQTDRCaVNkaV9UbmU5dkNHRWV3TnJWT29WZ2tERC1ySm8xeHdRX09BVkppcExyVVUtVzZuSjhTOC1oTktHRHZOTG1veW95U3R2U1pZcE5TXzJMYzZHY2t2TXlTNjNzZnlqSVpadURPeFFTRnpJUHlMOUxXNGV6eFBLaGpLR1p3Nm1OUlJkaEY5dEZyNGxfamZ6TTMySzQtSWhZeXFWQVgyQ3RpUDRqQlI1bE44Qk5zR3RHWUo4dkFHZk9GN2JHXzZ2TXJMZFN3a0NoSC1oSHd4Qlk?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-12-07T04:24:24+00:00"
+      "title": "Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHBCamtZR0pEbXBFRlpza2NTUVpWbS12ckdpTUJKcE1ucFFtVEY1dEdjbVkzNW0yaGxqU0ppeXJaUC1BczdIdUo2NkRoNnNrQmFFYjhKaFpOZmlDOERPTTZVT2pjMHlDaVc4ckxYcGFVcllfN1hlMU81aThIZ3RlaHRLQnRQd1FKQU5hWEUtN1pRd0cwSkJtN3JMNERYSWRpdmxpVEw1b0ZKd0ZuOTBGWjRqaWtkRElRd3F5MVp4Z1FvdWotTlpn?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-07T14:44:23+00:00"
     }
   ],
   "risk": {
