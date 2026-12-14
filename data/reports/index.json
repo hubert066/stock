@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-11",
+    "session": "institution",
+    "status": "ok",
+    "generated_at": "2026-12-14T07:50:39.028Z",
+    "production": "chatgpt_scheduled_source_checked"
+  },
+  {
+    "date": "2026-12-11",
     "session": "closing",
     "status": "ok",
     "generated_at": "2026-12-12T04:50:37.871Z",
