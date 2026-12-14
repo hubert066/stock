@@ -2691,5 +2691,117 @@
       ],
       "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
     }
+  },
+  {
+    "generated_at": "2026-12-14T15:34:53.350840+00:00",
+    "coverage": {
+      "taiex": "2026-12-14",
+      "sp500": "2026-12-14",
+      "sox": "2026-12-14",
+      "vix": "2026-12-14",
+      "usd_twd": "2026-12-14",
+      "us10y": "2026-12-14"
+    },
+    "prices": {
+      "taiex": {
+        "name": "TAIEX 加權指數",
+        "symbol": "TAIEX",
+        "value": 37028.17,
+        "change": 213.78,
+        "pct": 0.581,
+        "date": "2026-12-14",
+        "source": "臺灣證券交易所（官方）",
+        "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
+      },
+      "sp500": {
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "value": 7105.1201,
+        "change": 38.9502,
+        "pct": 0.551,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "nasdaq": {
+        "name": "Nasdaq",
+        "symbol": "^IXIC",
+        "value": 23801.9688,
+        "change": 214.0078,
+        "pct": 0.907,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      },
+      "dow": {
+        "name": "Dow Jones",
+        "symbol": "^DJI",
+        "value": 49059.8203,
+        "change": 65.9414,
+        "pct": 0.135,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      },
+      "russell": {
+        "name": "Russell 2000",
+        "symbol": "^RUT",
+        "value": 2660.8547,
+        "change": 14.6948,
+        "pct": 0.555,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      },
+      "sox": {
+        "name": "SOX 費城半導體",
+        "symbol": "^SOX",
+        "value": 9291.1816,
+        "change": 123.3418,
+        "pct": 1.345,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5ESOX"
+      },
+      "vix": {
+        "name": "VIX",
+        "symbol": "^VIX",
+        "value": 22.43,
+        "change": -0.82,
+        "pct": -3.527,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5EVIX"
+      },
+      "usd_twd": {
+        "name": "USD/TWD",
+        "symbol": "TWD=X",
+        "value": 33.032,
+        "change": -0.0046,
+        "pct": -0.014,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/TWD%3DX"
+      },
+      "us10y": {
+        "name": "美國10年債殖利率",
+        "symbol": "^TNX",
+        "value": 4.893,
+        "change": 0.01,
+        "pct": 0.205,
+        "date": "2026-12-14",
+        "source": "Yahoo Finance（非官方、可能延遲）",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    "risk": {
+      "level": "偏高",
+      "score": 2,
+      "signals": [
+        "VIX ≥ 20",
+        "USD/TWD ≥ 33"
+      ],
+      "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
+    }
   }
 ]
