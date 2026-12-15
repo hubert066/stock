@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-14",
+  "status": "ok",
+  "production": "chatgpt_scheduled_source_checked",
+  "generated_at": "2026-12-15T02:50:26.754Z",
+  "note": "延遲補發；非14:00快照。指數截止13:30，成交額含盤後及鉅額、15:30匯率換算。",
+  "prices": {
+    "taiex": {
+      "name": "TAIEX 加權指數",
+      "symbol": "^TWII",
+      "value": 37028.17,
+      "pct": 0.58,
+      "change": 213.78,
+      "date": "2026-12-14",
+      "source": "TWSE／中央社",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=html",
+      "asof": "13:30收盤；成交額為15:30後官方統計",
+      "open": 37321.96,
+      "high": 37811.58,
+      "low": 36908.37,
+      "previous_close": 36814.39,
+      "turnover_billion_twd": 639.077314929
+    },
+    "sp500": {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "nasdaq": {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "dow": {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "russell": {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "sox": {
+      "name": "SOX 費城半導體",
+      "symbol": "^SOX",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "vix": {
+      "name": "VIX",
+      "symbol": "^VIX",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "usd_twd": {
+      "name": "USD/TWD",
+      "symbol": "TWD=X",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "us10y": {
+      "name": "美國10年債殖利率",
+      "symbol": "^TNX",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    "tsmc": {
+      "name": "台積電",
+      "symbol": "2330.TW",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    }
+  },
+  "watchlist": [
+    {
+      "name": "台積電",
+      "symbol": "2330.TW",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "聯發科",
+      "symbol": "2454.TW",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "台達電",
+      "symbol": "2308.TW",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "鴻海",
+      "symbol": "2317.TW",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "AMD",
+      "symbol": "AMD",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Broadcom",
+      "symbol": "AVGO",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Micron",
+      "symbol": "MU",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Microsoft",
+      "symbol": "MSFT",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "0050 元大台灣50",
+      "symbol": "0050.TW",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "0052 富邦科技",
+      "symbol": "0052.TW",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "00662 富邦NASDAQ",
+      "symbol": "00662.TW",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "00646 元大S&P500",
+      "symbol": "00646.TW",
+      "value": null,
+      "pct": null,
+      "change": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "VOO Vanguard S&P500",
+      "symbol": "VOO",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "廣達",
+      "symbol": "2382.TW",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-14",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Tesla",
+      "symbol": "TSLA",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Meta",
+      "symbol": "META",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Alphabet",
+      "symbol": "GOOGL",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "Apple",
+      "symbol": "AAPL",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "CrowdStrike",
+      "symbol": "CRWD",
+      "value": null,
+      "change": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    }
+  ],
+  "sectors": [
+    {
+      "name": "科技",
+      "symbol": "XLK",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "原物料",
+      "symbol": "XLB",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "工業",
+      "symbol": "XLI",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "公用事業",
+      "symbol": "XLU",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "房地產",
+      "symbol": "XLRE",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "必需消費",
+      "symbol": "XLP",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "非必需消費",
+      "symbol": "XLY",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "醫療保健",
+      "symbol": "XLV",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "金融",
+      "symbol": "XLF",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "能源",
+      "symbol": "XLE",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    },
+    {
+      "name": "通訊服務",
+      "symbol": "XLC",
+      "value": null,
+      "pct": null,
+      "date": "2026-12-11",
+      "source": "未完成核實或再利用權限未確認",
+      "url": null,
+      "asof": null
+    }
+  ],
+  "news": [],
+  "risk": {
+    "level": "高波動風險",
+    "score": null,
+    "signals": [
+      "盤中高低差903.21點",
+      "反彈幅度收斂",
+      "成交額增加3.13%"
+    ],
+    "description": "定性判斷，非機率模型。"
+  },
+  "headline": "台股反彈但漲幅收斂",
+  "summary": "加權收37028.17點，漲213.78點（0.58%），官方全日成交額6390.77億元，較前日增3.13%。",
+  "thesis": "價漲量增但收盤遠離日高，反彈延續性仍待確認。",
+  "factors": [
+    {
+      "title": "價量",
+      "text": "同口徑成交額由6196.79億增至6390.77億。",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=html"
+    }
+  ],
+  "scenarios": [],
+  "next_session_scenarios": [],
+  "validation": {
+    "scenario": null,
+    "text": "原早盤檔案不存在，無可驗證事前預測；補發時下一交易日已開盤，不回填情境。"
+  },
+  "sources": [
+    {
+      "id": "twse",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=html"
+    },
+    {
+      "id": "cna",
+      "url": "https://www.cna.com.tw/news/afe/202612140119.aspx"
+    },
+    {
+      "id": "global",
+      "url": "https://www.stockq.org/stock/history/2026/12/20261211_tc.php"
+    },
+    {
+      "id": "futures",
+      "url": "https://www.taifex.com.tw/enl/eng3/futContractsDate"
+    },
+    {
+      "id": "institution",
+      "url": "https://wwwc.twse.com.tw/en/trading/foreign/bfi82u.html"
+    }
+  ],
+  "warnings": [
+    "非核心行情搜尋後未確認完整核實或公開再利用權限，留null。",
+    "媒體一般交易成交額6153.7億元與官方全日口徑不同。",
+    "20日均額未取得完整同口徑資料。"
+  ],
+  "price_volume": {
+    "turnover": {
+      "value": 6390.77314929,
+      "unit": "新台幣億元",
+      "date": "2026-12-14",
+      "source": "TWSE FMTQIK",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=html",
+      "asof": "盤後統計"
+    },
+    "previous_turnover": {
+      "value": 6196.78527784,
+      "unit": "新台幣億元",
+      "date": "2026-12-11",
+      "source": "TWSE FMTQIK",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=html",
+      "asof": "盤後統計"
+    },
+    "average_20_turnover": {
+      "value": null,
+      "unit": "新台幣億元",
+      "date": "2026-12-11",
+      "source": "未完成核實",
+      "url": null,
+      "asof": null
+    },
+    "analysis": "同口徑成交額增3.13%，價漲量增，但收盤距日高783.41點。",
+    "watch_points": [
+      "36908.37日低",
+      "37000整數關卡",
+      "37811.58日高"
+    ]
+  },
+  "session": "closing",
+  "scheduled_at": "2026-12-14T14:00:00+08:00"
+}
