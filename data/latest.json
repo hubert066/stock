@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-14T23:16:16.556054+00:00",
+  "generated_at": "2026-12-15T07:02:38.332065+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-14",
     "sp500": "2026-12-14",
     "sox": "2026-12-14",
     "vix": "2026-12-14",
-    "usd_twd": "2026-12-14",
+    "usd_twd": "2026-12-15",
     "us10y": "2026-12-14"
   },
   "prices": {
@@ -54,8 +54,8 @@
     "russell": {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2620.5781,
-      "change": -25.5818,
+      "value": 2620.5801,
+      "change": -25.5798,
       "pct": -0.967,
       "date": "2026-12-14",
       "source": "Yahoo Finance（非官方、可能延遲）",
@@ -64,8 +64,8 @@
     "sox": {
       "name": "SOX 費城半導體",
       "symbol": "^SOX",
-      "value": 8886.083,
-      "change": -281.7568,
+      "value": 8886.0801,
+      "change": -281.7598,
       "pct": -3.073,
       "date": "2026-12-14",
       "source": "Yahoo Finance（非官方、可能延遲）",
@@ -84,10 +84,10 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.055,
-      "change": 0.0184,
-      "pct": 0.056,
-      "date": "2026-12-14",
+      "value": 33.107,
+      "change": 0.0626,
+      "pct": 0.189,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
     },
@@ -106,40 +106,40 @@
     {
       "name": "台積電",
       "symbol": "2330.TW",
-      "value": 2050.0,
-      "change": 40.0,
-      "pct": 1.99,
-      "date": "2026-12-14",
+      "value": 2000.0,
+      "change": -50.0,
+      "pct": -2.439,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2330.TW"
     },
     {
       "name": "聯發科",
       "symbol": "2454.TW",
-      "value": 3450.0,
-      "change": -35.0,
-      "pct": -1.004,
-      "date": "2026-12-14",
+      "value": 3355.0,
+      "change": -95.0,
+      "pct": -2.754,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2454.TW"
     },
     {
       "name": "台達電",
       "symbol": "2308.TW",
-      "value": 940.0,
-      "change": -15.0,
-      "pct": -1.571,
-      "date": "2026-12-14",
+      "value": 919.0,
+      "change": -21.0,
+      "pct": -2.234,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2308.TW"
     },
     {
       "name": "鴻海",
       "symbol": "2317.TW",
-      "value": 209.0,
-      "change": 3.0,
-      "pct": 1.456,
-      "date": "2026-12-14",
+      "value": 206.0,
+      "change": -3.0,
+      "pct": -1.435,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2317.TW"
     },
@@ -196,40 +196,40 @@
     {
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
-      "value": 87.05,
-      "change": 0.9,
-      "pct": 1.045,
-      "date": "2026-12-14",
+      "value": 85.0,
+      "change": -2.05,
+      "pct": -2.355,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
     },
     {
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
-      "value": 50.35,
-      "change": 0.63,
-      "pct": 1.267,
-      "date": "2026-12-14",
+      "value": 49.19,
+      "change": -1.16,
+      "pct": -2.304,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
     },
     {
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
-      "value": 22.32,
-      "change": 0.47,
-      "pct": 2.151,
-      "date": "2026-12-14",
+      "value": 22.2,
+      "change": -0.12,
+      "pct": -0.538,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
     },
     {
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
-      "value": 73.9,
-      "change": 0.65,
-      "pct": 0.887,
-      "date": "2026-12-14",
+      "value": 73.4,
+      "change": -0.5,
+      "pct": -0.677,
+      "date": "2026-12-15",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
     },
@@ -246,11 +246,18 @@
   ],
   "news": [
     {
+      "region": "台灣",
+      "title": "台股開低早盤重挫700點！台積電一度跌破2,000元 聯發科攜鴻海力抗空 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96WVFRV3BKSlJ2eWt4SGgzUDl2RG0zd2dobkp5d2dPc05lOTkzMVRiRTBvNWFOLS1TM1Q5OHVlTXlqTTNkNjJUeWR6dVZNNERv0gFWQVVfeXFMT2wtd1pSVnNENFVUNjNOVkl3eWsyNzdsS1ZCenp3dzFfZ0haM21fSm1jSG52VmhzbkdJaTBHX2pkdnpIVmhDdVg4MnhmclpMTXlPWGFKQ2c?oc=5",
+      "source": "udn",
+      "published_at": "2026-12-15T01:17:54+00:00"
+    },
+    {
       "region": "美國",
-      "title": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSHhqbkFUZmVLcmo0cXpxSktPZ2dJWXA4bHZqVUVfQXhiX2sxNTZOSGdBT0hxcjRnbnZQOXJpZlkxVHVSZlgzOHl3UE5raV8tZUtwemFVVHVjMUFWdmFXYUduclAyS2h1eEJQRUtrUmNGVmZmbGhXQXU1LUFDOFdMX1k3RlA3QjQzTlFTcDYtRENzZ2pwQ1A1Z1FTc2VnQUJhVVhwSlZJTTFteW5KZ185SGtBX3h1TEFfTUZ6OGM2dkg0clNNb1RPX2x1aUJfQQ?oc=5",
+      "title": "Dow Jones falls 494 points as AI stocks and financials extend losses - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkd5UzMwOWhPaGxoRGtjaTlHQ0J1anFZUGpkSzVkUEU5QUdNaFBWeWstajV4UzhjUUVkQ2cxWDFWRkhESTVPdlpKWmVKRktQdVlNcTRlQXp3NWpPOFhQTXMyRFBSVkI0ZDB3NC1lNW5Qa3p3TW9wRzhjRVRrd0gta1R4UnozZ2otOUs1UHlXLXlmTUstX2kzMWtNZi15UGlIUDU4aHBqdGh0dHphSGJYcDVveGg0Q0poMHg2bE93YlNydw?oc=5",
       "source": "TradingView",
-      "published_at": "2026-12-13T14:00:33+00:00"
+      "published_at": "2026-12-14T21:22:46+00:00"
     },
     {
       "region": "美國",
@@ -290,7 +297,7 @@
     {
       "region": "美國",
       "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNcTFQZEdFdmZlMV9xQUxZeFk2VGpXMWpkRVE3aDZsUzlmdWRJLXYzWXpwRWs5ZUZNeUEzbTE4cHVaei16WklHSnlOeFZRYVdBWWNsMWFpcFh5Rk13MFhOZ0NaSWUzSVdZRUNrX2JrWjRkTlphMkU2elVxTWh5OVhmem8zLTJvN0U3RHJFVHc1eHAxSjVBSFV0dzM3VzQtUDJVeXVFakowNV9BMTVReTlKYTBOMnlTYklmeGRicWVwNkFjVW5kdi1IVzh2Z2M4dXhiOFdYOVhhMFVwLUtOTkNGQ0RfSlI1dFJucmZBaXFDM3VMdjFJc2YwLW12cjRlZTdERElFZ2UydEJBMldkX2tFLTdMempQeG5HaDh0eVdrNmZ0dWZEMWFDOENlM1RBNkFsWGhVdjN0M29oeERzQ0ZralQwX0dXV3hTWnBsNg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNSHdjQVBUMFR2bDVvR2hpOGZncUt1R2Vvbm91QVhWSndiekhEa2RQZW9xeHFQcmlHcWtUcnNKS05kSXBFWDc4SElKTnNvUXVKc0ZWYTVYUThrSFJOcDhHaG1lbFpzd00zYkdVbkwtYWc1eEpMb01laGpSNWZlcElZZG9IQUZqTXNjdzZhLTRqNVNBbFhSdndSMVFEUnNGbUc2Y1dJbE9HYUowcWZSaWp2RVg5cXhZM254M0hsSjhMX2dMcFRNWldyNXhBTkRNWG1wa3dBQ19RRF9kaEhYWVNXamQ4VlpkRkg3cnEtY0U1X25JbTRUXzZlc2Vzc2NTZnU3MXNleWRsenhUdWQwN2NwejNKelF4MUdtNVJxRVZfSjhJSkJyWHdwWmY0RjdkbHA1UE5KWWh3?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-11T02:49:05+00:00"
     },
@@ -321,13 +328,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMExWZWcxQ1RVb0tFOFNiSmtKQnIyLWpxdno5ZXlnbVV6MGhiajVOS3lzVmItbG1SM0xsT2dqNm1OQ05VVnJidVpCUldpUzhYLUtiVTRMNzJzQVlvU2YxWmpYZFBha2VYVUN2V1pmZ3ZyVk1yZTBwZUtCdldYZFNBdGpFVHd0bVdhRDJLYWh2ZTZaakZocm1FT2pfTy0?oc=5",
       "source": "富途牛牛",
       "published_at": "2026-12-10T10:43:43+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "NQ: Nasdaq Futures Slide 1% as Traders Digest Fed Hike, Two More Penciled In for 2027 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSGVOeTBiT3EyN0o2ZkFWUDZSZkxKV0hwUTBoVUtUbi1YaS1lVUZ0cVZSRXdRMC03ZmkyVXZfME51VkNKRUlBZzVIYXVpemwwa0RHRUxlSFN6Q09Wd211My1mSWFVMDZjcUxJMWVPaWt2RkJNbXF1eWN3ZE9FbzNMWDNCbWxGWmZHN2dZZTVfREt2dU0wWjJibm0wNXJsM0tUZXdRMTB3em9qUUtBYmk1SFRxOURmb0p6VXg4YnEtdGlmY28xLWVMaEdlY0JBUnZ1ZXV0UU1WYW16a0E?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-10T07:24:42+00:00"
     }
   ],
   "risk": {
