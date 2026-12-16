@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-16T01:29:29.478476+00:00",
+  "generated_at": "2026-12-16T04:32:08.668858+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-15",
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.098,
-      "change": 0.0434,
-      "pct": 0.131,
+      "value": 33.105,
+      "change": 0.0504,
+      "pct": 0.152,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -106,9 +106,9 @@
     {
       "name": "台積電",
       "symbol": "2330.TW",
-      "value": 1975.0,
-      "change": -25.0,
-      "pct": -1.25,
+      "value": 2010.0,
+      "change": 10.0,
+      "pct": 0.5,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2330.TW"
@@ -116,9 +116,9 @@
     {
       "name": "聯發科",
       "symbol": "2454.TW",
-      "value": 3240.0,
-      "change": -115.0,
-      "pct": -3.428,
+      "value": 3530.0,
+      "change": 175.0,
+      "pct": 5.216,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2454.TW"
@@ -126,9 +126,9 @@
     {
       "name": "台達電",
       "symbol": "2308.TW",
-      "value": 898.0,
-      "change": -21.0,
-      "pct": -2.285,
+      "value": 957.0,
+      "change": 38.0,
+      "pct": 4.135,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2308.TW"
@@ -136,9 +136,9 @@
     {
       "name": "鴻海",
       "symbol": "2317.TW",
-      "value": 203.0,
-      "change": -3.0,
-      "pct": -1.456,
+      "value": 209.0,
+      "change": 3.0,
+      "pct": 1.456,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2317.TW"
@@ -196,9 +196,9 @@
     {
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
-      "value": 83.1,
-      "change": -3.95,
-      "pct": -4.538,
+      "value": 85.85,
+      "change": -1.2,
+      "pct": -1.379,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
@@ -206,9 +206,9 @@
     {
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
-      "value": 48.21,
-      "change": -2.14,
-      "pct": -4.25,
+      "value": 49.87,
+      "change": -0.48,
+      "pct": -0.953,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
@@ -216,9 +216,9 @@
     {
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
-      "value": 21.73,
-      "change": -0.59,
-      "pct": -2.643,
+      "value": 22.06,
+      "change": -0.26,
+      "pct": -1.165,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
@@ -226,9 +226,9 @@
     {
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
-      "value": 71.8,
-      "change": -2.1,
-      "pct": -2.842,
+      "value": 72.5,
+      "change": -1.4,
+      "pct": -1.894,
       "date": "2026-12-16",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
