@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-18",
+  "session": "closing",
+  "status": "ok",
+  "generated_at": "2026-12-18T19:34:44.585435+08:00",
+  "note": "規則式快報，非AI生成或回測模型。各市場來源日期不同；台股早盤採09:15前最後可用1分鐘K線，收盤採證交所官方資料。未取得的數值不補造。",
+  "prices": {
+    "taiex": {
+      "name": "TAIEX 加權指數",
+      "symbol": "TAIEX",
+      "value": 38437.38,
+      "change": 170.15,
+      "pct": 0.445,
+      "date": "2026-12-18",
+      "source": "臺灣證券交易所（官方）",
+      "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html",
+      "asof": "官方日收盤"
+    },
+    "sp500": {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "value": 7196.6001,
+      "change": 222.52,
+      "pct": 3.191,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "nasdaq": {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "value": 24420.1797,
+      "change": 971.6797,
+      "pct": 4.144,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "dow": {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "value": 48973.7891,
+      "change": 1057.3672,
+      "pct": 2.207,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5EDJI",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "russell": {
+      "name": "Russell 2000",
+      "symbol": "^RUT",
+      "value": 2667.8601,
+      "change": 61.0901,
+      "pct": 2.344,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5ERUT",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "sox": {
+      "name": "SOX 費城半導體",
+      "symbol": "^SOX",
+      "value": 10180.0303,
+      "change": 810.1006,
+      "pct": 8.646,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5ESOX",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "vix": {
+      "name": "VIX",
+      "symbol": "^VIX",
+      "value": 20.83,
+      "change": 0.45,
+      "pct": 2.208,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5EVIX",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "usd_twd": {
+      "name": "USD/TWD",
+      "symbol": "TWD=X",
+      "value": 33.125,
+      "change": 0.058,
+      "pct": 0.175,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/TWD%3DX",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "us10y": {
+      "name": "美國10年債殖利率",
+      "symbol": "^TNX",
+      "value": 4.971,
+      "change": 0.076,
+      "pct": 1.553,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/%5ETNX",
+      "asof": "來源交易日報價（非即時）"
+    },
+    "tsmc": {
+      "name": "台積電",
+      "symbol": "2330.TW",
+      "value": 2125.0,
+      "change": 35.0,
+      "pct": 1.675,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/2330.TW",
+      "asof": "來源交易日報價（非即時）"
+    }
+  },
+  "watchlist": [
+    {
+      "name": "台積電",
+      "symbol": "2330.TW",
+      "value": 2125.0,
+      "change": 35.0,
+      "pct": 1.675,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/2330.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "聯發科",
+      "symbol": "2454.TW",
+      "value": 3630.0,
+      "change": 20.0,
+      "pct": 0.554,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/2454.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "台達電",
+      "symbol": "2308.TW",
+      "value": 1050.0,
+      "change": 15.0,
+      "pct": 1.449,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/2308.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "鴻海",
+      "symbol": "2317.TW",
+      "value": 222.5,
+      "change": 6.5,
+      "pct": 3.009,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/2317.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "value": 137.77,
+      "change": 14.49,
+      "pct": 11.754,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "AMD",
+      "symbol": "AMD",
+      "value": 507.18,
+      "change": 52.73,
+      "pct": 11.603,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Broadcom",
+      "symbol": "AVGO",
+      "value": 389.05,
+      "change": 28.37,
+      "pct": 7.866,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/AVGO",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Micron",
+      "symbol": "MU",
+      "value": 859.81,
+      "change": 58.02,
+      "pct": 7.236,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Microsoft",
+      "symbol": "MSFT",
+      "value": 439.2,
+      "change": 16.91,
+      "pct": 4.004,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/MSFT",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "0050 元大台灣50",
+      "symbol": "0050.TW",
+      "value": 90.0,
+      "change": 0.05,
+      "pct": 0.056,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/0050.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "0052 富邦科技",
+      "symbol": "0052.TW",
+      "value": 52.5,
+      "change": 0.15,
+      "pct": 0.287,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/0052.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "00662 富邦NASDAQ",
+      "symbol": "00662.TW",
+      "value": 23.05,
+      "change": 0.56,
+      "pct": 2.49,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/00662.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "00646 元大S&P500",
+      "symbol": "00646.TW",
+      "value": 74.8,
+      "change": 1.6,
+      "pct": 2.186,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/00646.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "VOO Vanguard S&P500",
+      "symbol": "VOO",
+      "value": 660.95,
+      "change": 21.12,
+      "pct": 3.301,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/VOO",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "廣達",
+      "symbol": "2382.TW",
+      "value": 281.0,
+      "change": 10.5,
+      "pct": 3.882,
+      "date": "2026-12-18",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/2382.TW",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Tesla",
+      "symbol": "TSLA",
+      "value": 376.03,
+      "change": 12.47,
+      "pct": 3.43,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/TSLA",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Meta",
+      "symbol": "META",
+      "value": 703.8,
+      "change": 25.89,
+      "pct": 3.819,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/META",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Alphabet",
+      "symbol": "GOOGL",
+      "value": 279.92,
+      "change": 13.92,
+      "pct": 5.233,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/GOOGL",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "Apple",
+      "symbol": "AAPL",
+      "value": 328.73,
+      "change": 2.16,
+      "pct": 0.661,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/AAPL",
+      "asof": "來源交易日報價（非即時）"
+    },
+    {
+      "name": "CrowdStrike",
+      "symbol": "CRWD",
+      "value": 241.1,
+      "change": 5.97,
+      "pct": 2.539,
+      "date": "2026-12-17",
+      "source": "Yahoo Finance（非官方、可能延遲）",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "asof": "來源交易日報價（非即時）"
+    }
+  ],
+  "news": [
+    {
+      "region": "美國",
+      "title": "SPX: S&P 500 Surges 3.2% as Semiconductor Stocks Power Spectacular Comeback - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1Z1b0JvbVBVMzN3d0xQSTRHQVFqR29CY1B3OGhaUVdWTl9HZV9xa01aMkFHcWZTeGtOQkdGUm8xYVE1b1ljelNBeW5tbEE1MlJpVHVPMUgyZVJZZy1zcGZBbHc5TWdMUEcxczZHYVgtVW1ERVdyZEx2ZUdjWXNyM3c3MGhuejJJZ0w3ME4tb3ZLeE83dEdPT1pfaHNveVI0NUZFb0pRbDJXOEhCUGNreGFhTGtEXzBZVFVrTF9oaE56MWxjbVFUT280TG4yc00?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18T07:25:05+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXFOQVdfd0hoYkNUR0NlNVpKWVNmWmI3aXJ2MXU2Ty1USFBrMGQ5a3B4Sjg4SEhRV3hVWUpobG5OZTNjTkh5czFfcDY5R1RTa2dxTW1PSmp2X2xnQnRwdnZaV1V6NDVsUHdCREp2blZKV3lmcTVxSzEzNVQwTlFHdC1kc2VsV1M2UUFxNmJUVFVFX01lM1NtaXpuazZiaUNOM3Npa25ESDR6enduWkZuRGR2NFNjby12R2JHNnBDVDBnbmJYTXZ4aFEwMjZaSzZOanNDeWVTQ05seURqTFl6ag?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-17T02:06:15+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGlsV0stT3c0eTZ2emcwQjNJX2RKN05BYU5DWTBxWGN0RHpOUU1qTVFEeVp4TEF4YlJ0VFg1Q2FZZWwtRU1EaDhMQVpIdjdBdEl6dnlmNXI3bVZzM2tRM0VDWnFLUXZOaWpCeHk3NDlWdUtLNkhrTUQ5cDZlYjBfUzVUaFNqWU91WlM4cEhHS1Rqaml1Y3BSZHNFb3BrMGMtY3JUVEFtd3BaM2Y5WGVUVzk5czY0R0tjb1FHMi1BNDRWY0dxOEE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-16T21:24:01+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Nasdaq opens higher as Nvidia, Micron lead tech stock recovery on Wall Street - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORUhIbVNBN0tSMGtkUW02UDFiVG04OWV0R3VTeUNmNzFzbmpxUGJFNkE1dE9yQmh4alYtWUp2T2Q1aGJSdkFsa0E0ckwyN19HMjNEVDBjZkZnWXJoMXp4YnVvN0pRdDFXWTU0aDZKZ0NabTM4V0pfY1ZPcWRoeWVxWk5FR2pydm9KQnJNUEtOM0Q3NjUtN21pMmM4SGJ3Z2RFRFE5REE1cjJJLTBja2ZfTEJBT3M1ZUpqVHFpLUdiR05iRVdHbzl3QTRIOS0?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-16T14:41:30+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Nasdaq futures surge 250 points: 5 things to know before Wall Street opens - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeEJXYlp1ZXl3dUtUQUpoa2RzNjVpb2NnSWUwOVE4VVQ3ci1lcWJ4YjNZQmd4X0Zmc293aXJITVUwVFRQQXFMY0tTcGZodTdBTFFTV3FEeWdEYlpkVkV1WFlXcGROaHRXWmpkT0NOd2FVMWJVelZ1ci1HRENnSGtRTm9ETFdIcjRUaGctdENNS3RKUXNudGx4TEVxZ1o0bm1EUXdlbFVNck13bl9ZZFNVQjg5QnJVOXVXQ2JIaWllOWVSNWJfbUtjWk8yODFyc3NIUmUyc21GdzNyV3NJUVN0WUtn?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-16T11:37:30+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Dow Jones falls 494 points as AI stocks and financials extend losses - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkd5UzMwOWhPaGxoRGtjaTlHQ0J1anFZUGpkSzVkUEU5QUdNaFBWeWstajV4UzhjUUVkQ2cxWDFWRkhESTVPdlpKWmVKRktQdVlNcTRlQXp3NWpPOFhQTXMyRFBSVkI0ZDB3NC1lNW5Qa3p3TW9wRzhjRVRrd0gta1R4UnozZ2otOUs1UHlXLXlmTUstX2kzMWtNZi15UGlIUDU4aHBqdGh0dHphSGJYcDVveGg0Q0poMHg2bE93YlNydw?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-14T21:22:46+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "US MARKET CLOSE | Major Indexes Diverge as Nasdaq Rises Over 1%, Philadelphia Semiconductor Index Gains Over 4% - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdkVFZHI4WjRad19MaHU0R18yUEhTR19icE9zQ0JzQVJQMnlpaFlFR0xYTGo0aHptWGU2VVhVNy1BTFZZVWMtWUFoWmwtb2x3ZVNfZEl2cDJpVmRNSE9xcVg2X2gwWDNrYk5TdVFDUUlrR0labGRLX1lYQzhmUmNoWTRDbkdtTzJMNFJOV0d1RFh3LS1VNU8yX0dQYWRyYjRDUWJvbXhBQTlrcTliQWFxRnp6NnQtRkwtRnZMTlVBOFRGeWJaOG51X0NqTE9ITnk0R084UHpPVDhxbFlRNnlYMUVWMFVGRzNnNm9LYUJyX1Rxb3hjRTJQOVJzbGY?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-12T09:04:25+00:00"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "科技",
+      "pct": 5.711
+    },
+    {
+      "name": "能源",
+      "pct": 2.623
+    },
+    {
+      "name": "工業",
+      "pct": 2.198
+    },
+    {
+      "name": "通訊服務",
+      "pct": 2.132
+    },
+    {
+      "name": "金融",
+      "pct": 2.031
+    },
+    {
+      "name": "公用事業",
+      "pct": 1.811
+    },
+    {
+      "name": "非必需消費",
+      "pct": 1.791
+    },
+    {
+      "name": "原物料",
+      "pct": 1.106
+    },
+    {
+      "name": "房地產",
+      "pct": 1.028
+    },
+    {
+      "name": "醫療保健",
+      "pct": 0.828
+    },
+    {
+      "name": "必需消費",
+      "pct": 0.342
+    }
+  ],
+  "risk": {
+    "level": "偏高",
+    "score": 2,
+    "signals": [
+      "VIX ≥ 20",
+      "USD/TWD ≥ 33"
+    ],
+    "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
+  },
+  "headline": "台股收盤｜上漲，留意科技股與風險訊號",
+  "summary": "台股收盤指數 38,437.38；相較前收 +0.45%。 下方新聞為Google News RSS原始標題，內容未獨立查核。",
+  "thesis": "規則式市場觀察：短線漲跌與中期趨勢需分開判斷。",
+  "factors": [
+    {
+      "title": "半導體動能",
+      "text": "SOX 費城半導體 10,180.030（2026-12-17）。觀察台股科技族群是否同步。"
+    },
+    {
+      "title": "避險情緒",
+      "text": "VIX 20.830（2026-12-18）。波動升高不必然預示下跌。"
+    },
+    {
+      "title": "美債利率",
+      "text": "美國10年債殖利率 4.971（2026-12-17）。殖利率上升可能對長久期估值施壓。"
+    },
+    {
+      "title": "匯率訊號",
+      "text": "USD/TWD 33.125（2026-12-18）。匯率變動不等同外資實際買賣超。"
+    }
+  ],
+  "scenarios": [],
+  "validation": {
+    "scenario": "缺少早盤報告",
+    "text": "無法驗證，未回填早盤假設。"
+  }
+}

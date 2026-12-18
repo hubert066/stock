@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-18T06:53:47.187938+00:00",
+  "generated_at": "2026-12-18T11:34:45.702484+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
-    "taiex": "2026-12-17",
+    "taiex": "2026-12-18",
     "sp500": "2026-12-17",
     "sox": "2026-12-17",
-    "vix": "2026-12-17",
+    "vix": "2026-12-18",
     "usd_twd": "2026-12-18",
     "us10y": "2026-12-17"
   },
@@ -14,10 +14,10 @@
     "taiex": {
       "name": "TAIEX 加權指數",
       "symbol": "TAIEX",
-      "value": 38267.23,
-      "change": 1400.71,
-      "pct": 3.799,
-      "date": "2026-12-17",
+      "value": 38437.38,
+      "change": 170.15,
+      "pct": 0.445,
+      "date": "2026-12-18",
       "source": "臺灣證券交易所（官方）",
       "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
     },
@@ -74,19 +74,19 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 20.38,
-      "change": -3.39,
-      "pct": -14.262,
-      "date": "2026-12-17",
+      "value": 20.83,
+      "change": 0.45,
+      "pct": 2.208,
+      "date": "2026-12-18",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.136,
-      "change": 0.069,
-      "pct": 0.209,
+      "value": 33.125,
+      "change": 0.058,
+      "pct": 0.175,
       "date": "2026-12-18",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -197,8 +197,8 @@
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
       "value": 90.0,
-      "change": 3.5,
-      "pct": 4.046,
+      "change": 0.05,
+      "pct": 0.056,
       "date": "2026-12-18",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
@@ -207,8 +207,8 @@
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
       "value": 52.5,
-      "change": 2.3,
-      "pct": 4.582,
+      "change": 0.15,
+      "pct": 0.287,
       "date": "2026-12-18",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
@@ -217,8 +217,8 @@
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
       "value": 23.05,
-      "change": 0.95,
-      "pct": 4.299,
+      "change": 0.56,
+      "pct": 2.49,
       "date": "2026-12-18",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
@@ -227,8 +227,8 @@
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
       "value": 74.8,
-      "change": 2.3,
-      "pct": 3.172,
+      "change": 1.6,
+      "pct": 2.186,
       "date": "2026-12-18",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
@@ -247,17 +247,10 @@
   "news": [
     {
       "region": "美國",
-      "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRG5oanVGOUV0czhseWxuR3c2WXlRWjA1SUsyY1hJLXo5a250SEFuMkp0U1oxZlJESlc4eDFNQ1hRUllWYVA4WGhwbjhLZVlpdFQ5YmZzR0pabFRHMkp1czlaNkVieUFuM1FhTmM2cElqa1hSSzJXTUx1aWZ1a21iX2pMZzVGU2M3NjloYWc1RjlsV1h3SXRtaGtLbjVRZVRlMWItMlVnbzlNdk9XUV9nOFdha2ZmSGFGQ0s2M1BVUllMUQ?oc=5",
+      "title": "SPX: S&P 500 Surges 3.2% as Semiconductor Stocks Power Spectacular Comeback - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1Z1b0JvbVBVMzN3d0xQSTRHQVFqR29CY1B3OGhaUVdWTl9HZV9xa01aMkFHcWZTeGtOQkdGUm8xYVE1b1ljelNBeW5tbEE1MlJpVHVPMUgyZVJZZy1zcGZBbHc5TWdMUEcxczZHYVgtVW1ERVdyZEx2ZUdjWXNyM3c3MGhuejJJZ0w3ME4tb3ZLeE83dEdPT1pfaHNveVI0NUZFb0pRbDJXOEhCUGNreGFhTGtEXzBZVFVrTF9oaE56MWxjbVFUT280TG4yc00?oc=5",
       "source": "TradingView",
-      "published_at": "2026-12-17T21:28:27+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Dow Jones rises as chip stocks rally, Nvidia gains 7% - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFJtd2U5aDVxdEU1c1NNcTMxTWdLRGdqSFJnVU1ZRTh4RTNMZjI2eThycDJTYzNJbVJjYnd3bnl5RC1MNk9zbXNpR1pBNF9LX09hQlAxWUlmaE9HdXNuUmdmT3lfM3AtbEctdzQ4NkRGTDF6RGJkQ1Zyay1POVA3cHlqdm9rQzRzZGdsYUNiY0k5eEJJVWRKUWpsaFJFNklRVjN2UUs5aXFzSEE?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-17T14:41:37+00:00"
+      "published_at": "2026-12-18T07:25:05+00:00"
     },
     {
       "region": "美國",
@@ -288,13 +281,6 @@
       "published_at": "2026-12-16T11:37:30+00:00"
     },
     {
-      "region": "台灣",
-      "title": "台股開低早盤重挫700點！台積電一度跌破2,000元 聯發科攜鴻海力抗空 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96WVFRV3BKSlJ2eWt4SGgzUDl2RG0zd2dobkp5d2dPc05lOTkzMVRiRTBvNWFOLS1TM1Q5OHVlTXlqTTNkNjJUeWR6dVZNNERv0gFWQVVfeXFMT2wtd1pSVnNENFVUNjNOVkl3eWsyNzdsS1ZCenp3dzFfZ0haM21fSm1jSG52VmhzbkdJaTBHX2pkdnpIVmhDdVg4MnhmclpMTXlPWGFKQ2c?oc=5",
-      "source": "UDN",
-      "published_at": "2026-12-15T01:17:54+00:00"
-    },
-    {
       "region": "美國",
       "title": "Dow Jones falls 494 points as AI stocks and financials extend losses - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkd5UzMwOWhPaGxoRGtjaTlHQ0J1anFZUGpkSzVkUEU5QUdNaFBWeWstajV4UzhjUUVkQ2cxWDFWRkhESTVPdlpKWmVKRktQdVlNcTRlQXp3NWpPOFhQTXMyRFBSVkI0ZDB3NC1lNW5Qa3p3TW9wRzhjRVRrd0gta1R4UnozZ2otOUs1UHlXLXlmTUstX2kzMWtNZi15UGlIUDU4aHBqdGh0dHphSGJYcDVveGg0Q0poMHg2bE93YlNydw?oc=5",
@@ -307,13 +293,6 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdkVFZHI4WjRad19MaHU0R18yUEhTR19icE9zQ0JzQVJQMnlpaFlFR0xYTGo0aHptWGU2VVhVNy1BTFZZVWMtWUFoWmwtb2x3ZVNfZEl2cDJpVmRNSE9xcVg2X2gwWDNrYk5TdVFDUUlrR0labGRLX1lYQzhmUmNoWTRDbkdtTzJMNFJOV0d1RFh3LS1VNU8yX0dQYWRyYjRDUWJvbXhBQTlrcTliQWFxRnp6NnQtRkwtRnZMTlVBOFRGeWJaOG51X0NqTE9ITnk0R084UHpPVDhxbFlRNnlYMUVWMFVGRzNnNm9LYUJyX1Rxb3hjRTJQOVJzbGY?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-12T09:04:25+00:00"
-    },
-    {
-      "region": "台灣",
-      "title": "台股大跌原因3禍首！暴跌2000點破37K，外資6天賣超1710億，台積電台達電聯發科⋯國安基金護盤銀彈何時補 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWZzdUs1eER2N2dhaDM4T1I4aWJoZWxMNm95a0FJNlFvNWJQbWhtSG1jM1cxMkNvV3hUcWNPT1paUzB6WjJ5c3VLblBSZnF5NHQ0NVYzVnRXU3NMbVQ2SXJ1aGdDcC1XeGhKZFZZR2RiYU9Ob2htVVpSQnVWNlAwbA?oc=5",
-      "source": "今周刊",
-      "published_at": "2026-12-11T07:37:00+00:00"
     }
   ],
   "risk": {
