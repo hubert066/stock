@@ -3592,12 +3592,12 @@
     }
   },
   {
-    "generated_at": "2026-12-21T07:32:43.306323+00:00",
+    "generated_at": "2026-12-21T13:28:46.881832+00:00",
     "coverage": {
       "taiex": "2026-12-21",
       "sp500": "2026-12-18",
       "sox": "2026-12-18",
-      "vix": "2026-12-18",
+      "vix": "2026-12-21",
       "usd_twd": "2026-12-21",
       "us10y": "2026-12-18"
     },
@@ -3665,19 +3665,19 @@
       "vix": {
         "name": "VIX",
         "symbol": "^VIX",
-        "value": 17.39,
-        "change": -2.99,
-        "pct": -14.671,
-        "date": "2026-12-18",
+        "value": 17.33,
+        "change": -0.06,
+        "pct": -0.345,
+        "date": "2026-12-21",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EVIX"
       },
       "usd_twd": {
         "name": "USD/TWD",
         "symbol": "TWD=X",
-        "value": 33.028,
-        "change": -0.0709,
-        "pct": -0.214,
+        "value": 33.038,
+        "change": -0.0609,
+        "pct": -0.184,
         "date": "2026-12-21",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/TWD%3DX"
