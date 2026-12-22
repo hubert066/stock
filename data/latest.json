@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-22T07:43:15.277872+00:00",
+  "generated_at": "2026-12-22T12:56:04.037129+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-22",
     "sp500": "2026-12-21",
     "sox": "2026-12-21",
-    "vix": "2026-12-21",
+    "vix": "2026-12-22",
     "usd_twd": "2026-12-22",
     "us10y": "2026-12-21"
   },
@@ -74,19 +74,19 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 17.0,
-      "change": -0.39,
-      "pct": -2.243,
-      "date": "2026-12-21",
+      "value": 17.68,
+      "change": 0.68,
+      "pct": 4.0,
+      "date": "2026-12-22",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.111,
-      "change": 0.0072,
-      "pct": 0.022,
+      "value": 33.105,
+      "change": 0.0012,
+      "pct": 0.004,
       "date": "2026-12-22",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -251,6 +251,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdy1nME1FUHZIZFVGNVFKNXlYZkpBRElwSFlsR1QzMEM0d3BoSWRFNkU5Xy0zT3BMRnlZN1FsbDhaa2REUzRRdDdsSE1heldrZXcyczFQZFNFLVp6Wm5rY0JOZG9FOGhSTHBFOWt6UUlvSDRFRmtFWmN3NDB6U29yM3RMRTNyRGVaMVIxX3pqdEdqa1pQREFyaFUyNHdUajlpaUNIODFuS2lUXzRENXhQbzZOSVEyZ2RHMDFqLWI0TEZkeU0?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-21T12:11:17+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSDBGSXdpMXVQelRuTHVLejhiUk1oUFRuNnB0bjFxN09QU25JVXFBUXdMSUpUSmpIelFqYkFhZElCZzFMUXRXWUN2VEVEWXpqcjZHbUF4aGZIVEhoSXFoMllJSUxWX2hLS0p4d2IwQ2h5blJvX054aVEzT05udnRPYlVSVEJfdzNmRGFTVTBOWkR6N2NsU2lTUmVGdENRY0xQVGhEUEFMYkJpeHl5YkQwRXNOeW9fZkMwQ2dweUt3MEFYcV9xTDlRN0Y2Wm1JRU96Z2d1MTlEdVFtWElLdjRUeFAycl9TRnMwaTJicmViMDVJenhMTk5EZmlTeGJxYl9iRFlic29nVkJycXRWeGVMa1pWRQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-21T05:47:57+00:00"
     },
     {
       "region": "美國",
