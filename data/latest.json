@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-23T07:31:24.512002+00:00",
+  "generated_at": "2026-12-23T12:38:11.615375+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-23",
     "sp500": "2026-12-21",
     "sox": "2026-12-21",
-    "vix": "2026-12-21",
+    "vix": "2026-12-23",
     "usd_twd": "2026-12-23",
     "us10y": "2026-12-21"
   },
@@ -74,19 +74,19 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 17.0,
-      "change": -0.39,
-      "pct": -2.243,
-      "date": "2026-12-21",
+      "value": 17.18,
+      "change": 0.18,
+      "pct": 1.059,
+      "date": "2026-12-23",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.111,
-      "change": 0.0953,
-      "pct": 0.289,
+      "value": 33.057,
+      "change": 0.0413,
+      "pct": 0.125,
       "date": "2026-12-23",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -197,8 +197,8 @@
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
       "value": 87.05,
-      "change": -2.95,
-      "pct": -3.278,
+      "change": -3.4,
+      "pct": -3.759,
       "date": "2026-12-23",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
@@ -207,8 +207,8 @@
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
       "value": 50.9,
-      "change": -1.6,
-      "pct": -3.048,
+      "change": -2.1,
+      "pct": -3.962,
       "date": "2026-12-23",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
@@ -217,8 +217,8 @@
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
       "value": 23.29,
-      "change": 0.24,
-      "pct": 1.041,
+      "change": -0.29,
+      "pct": -1.23,
       "date": "2026-12-23",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
@@ -227,8 +227,8 @@
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
       "value": 76.25,
-      "change": 1.45,
-      "pct": 1.938,
+      "change": -0.4,
+      "pct": -0.522,
       "date": "2026-12-23",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
@@ -317,17 +317,10 @@
     },
     {
       "region": "美國",
-      "title": "NQ: Nasdaq Futures Jump 1% as Blockbuster AI Deals Revive Wall Street's December Rally - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYkdEY25ERDJablhxUWNfTy1BYTRiZjNQdUF4dG5Od1RqOWVkUXVVcUJmQjFDZGpteDlqenhZcnFLSFhSYk1NbDVuekN0cy1sZWFsNlp6MzhpejV4bjBUYXFlYVJDQ0kyYWh6aDRtRmZuUGZLakZ2TFQ3b3dDOFMxdk5TMGw0RTdqdVFzeXFFQmRqWUxMWjZNcGQ0RXdnaTNBRnhWamU1ZndydGYwck93dkd2VkZCUGNCM01wQ0c2eWN4UjI3djRmY2hybFIwdFZyYUpYbXJqemV1cHMyWnc?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-17T07:46:01+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Nasdaq futures surge 250 points: 5 things to know before Wall Street opens - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0JOMVlTSmZ6a2N0S2FRX29nYklCQVhYVWM2U21jYW1iM0lJTzM2cy1tNmJmd0xWWVY4ZFdJMmljY004VC1hNDRjamkyS0FrZFBkTnllT3Z3R1VhaHBFVXhsZmFnR3JDUUtvTjZNSDF2eGpPN0hVWExfd3luNmhxdkMzTUNhczFtNy1XTGlfd2tvbzRJUFAyN1Q1emU0YUJxWWxjT0UyZm5hTnE5NnVqVlBIUC1nRXNwel9teTBfNzVMU25lYmlMUg?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-16T11:37:30+00:00"
+      "title": "Dow Jones futures rise on AI optimism ahead of Micron earnings - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGYtRV9tVjdJU0VCamdwT05VVjdHMkhlUngzbDdKMDNuTTJmcmRJVHpaRWtmdWJocE5MNjRFLWdzN0gtWFFib25qd3gyNmt0cGJNekMwUXhxRUJ0TW05MkNvQW5zcURiVDJCMU1hb1lFYzZwSThlVmlvbldFblc4S2NwME9rcUJ0Y3hZTjFTVVU4TmNRcjB1Tng3dlhrRkRLSWFpY0FwVXoxNlhxcmtySWlwNy1pWmp2WmJONEZ5Tm5FQUVraTZwQ1BubFNjQQ?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-17T09:18:59+00:00"
     }
   ],
   "risk": {
