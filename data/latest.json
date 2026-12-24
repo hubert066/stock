@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-24T07:38:26.602319+00:00",
+  "generated_at": "2026-12-24T12:45:12.993758+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-24",
     "sp500": "2026-12-23",
     "sox": "2026-12-23",
-    "vix": "2026-12-23",
+    "vix": "2026-12-24",
     "usd_twd": "2026-12-24",
     "us10y": "2026-12-23"
   },
@@ -74,19 +74,19 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 15.68,
-      "change": -1.67,
-      "pct": -9.625,
-      "date": "2026-12-23",
+      "value": 15.56,
+      "change": -0.12,
+      "pct": -0.765,
+      "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.012,
-      "change": -0.0659,
-      "pct": -0.199,
+      "value": 32.996,
+      "change": -0.0819,
+      "pct": -0.248,
       "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -197,8 +197,8 @@
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
       "value": 89.25,
-      "change": -1.2,
-      "pct": -1.327,
+      "change": 2.2,
+      "pct": 2.527,
       "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
@@ -207,8 +207,8 @@
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
       "value": 52.2,
-      "change": -0.8,
-      "pct": -1.509,
+      "change": 1.3,
+      "pct": 2.554,
       "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
@@ -217,8 +217,8 @@
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
       "value": 23.68,
-      "change": 0.1,
-      "pct": 0.424,
+      "change": 0.39,
+      "pct": 1.675,
       "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
@@ -227,8 +227,8 @@
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
       "value": 77.1,
-      "change": 0.45,
-      "pct": 0.587,
+      "change": 0.85,
+      "pct": 1.115,
       "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
@@ -247,10 +247,10 @@
   "news": [
     {
       "region": "美國",
-      "title": "Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRnRoWE9lcDdaajdHMGFVY2FsZ0xJV0c0QmRGdWU3dG5jNzZhUEJUYjNaVDQycUZzd3dvZmdIWTFYekJKV1pTZ29nYnE4TUsyNFVBSzB3bENOM1JQekN4OGlWN1NJZjBLbkd0d044U0xnNTFHcFR4dUE5RGV5YnR5Qy1vNUNVMEthd3lmVHppZm5nMUNrWko0ekliYnNyLUxwX1ZUc2ZMVkdTV3ZwOTJBLW8tZ2Nzc3d0eWdydmJZQ0xXRlZlWC13?oc=5",
+      "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-23 — cnbctv:33ec603a8094b:0 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UeFBZNkRZY0wzaXRIbkhQN09MbzlITVpRSnFiUk02SlJsTERSWWw3NFdaOXp6Ri1McHg4MzZYaG0tZ19WeUxubzNCYWluQ0ZqQzRwdTNENllSQmRrZzZ3ZnVhcEhPUQ?oc=5",
       "source": "TradingView",
-      "published_at": "2026-12-23T21:21:21+00:00"
+      "published_at": "2026-12-23T06:17:07+00:00"
     },
     {
       "region": "美國",
@@ -310,32 +310,17 @@
     },
     {
       "region": "美國",
-      "title": "Nasdaq slips as Micron forecast disappoints and Fed warns on AI inflation - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGRPN2VZNzAtMlEyZUhhM0lCX19JenVBa19wWG5BTnNiaENtOXVoY2k4M0U5d2JlR2FoREdfcEdtM19GZGpiZm5hbEhFQi1KdzREYVR6dTlXcHRCUC1zREpXVTlvNXQtODlEc2pPRjFDTjBIX3h3SUdxMFlSX1lWSWRxSktJWTNDanVyQWNaSm00QTlsNHktNE92bWU1RFhBRmctN1NRR29ZajlQazBiQ3JHWXo1ZlZ4cEQwNUNYNjRMb2FDMHlVZQ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-18T14:46:12+00:00"
-    },
-    {
-      "region": "美國",
       "title": "SPX: S&P 500 Surges 3.2% as Semiconductor Stocks Power Spectacular Comeback - TradingView",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1Z1b0JvbVBVMzN3d0xQSTRHQVFqR29CY1B3OGhaUVdWTl9HZV9xa01aMkFHcWZTeGtOQkdGUm8xYVE1b1ljelNBeW5tbEE1MlJpVHVPMUgyZVJZZy1zcGZBbHc5TWdMUEcxczZHYVgtVW1ERVdyZEx2ZUdjWXNyM3c3MGhuejJJZ0w3ME4tb3ZLeE83dEdPT1pfaHNveVI0NUZFb0pRbDJXOEhCUGNreGFhTGtEXzBZVFVrTF9oaE56MWxjbVFUT280TG4yc00?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-18T07:25:05+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Nasdaq 100 futures jump 460 points: 5 things to know before Wall Street opens - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUFl5UUJVeTFnd3F0VFdGUUxpZDVGdFFEdVNiakJyTnppMHlwUFZFRmtRcHlrWmpJUldFUDJGRXFhR29kTjQ3THRtT0RIYlNLejNzcEw3b2xTQi1UYVM0Wklxb0ZYSVVsMmttUWFEX1RoNFhESzF1bHVISGEzMElFUlNuWElob2xQVkUzQlc2NjdPaVFnZE9EWnktZEU0cnNCNUIwWDVlRWZTai1tMVVUZHZsNURjc1gwQmpZYkplekpVVXF3b2tCRzFLY0Y?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-17T11:43:31+00:00"
     }
   ],
   "risk": {
-    "level": "偏高",
-    "score": 2,
+    "level": "一般",
+    "score": 1,
     "signals": [
-      "美國10年債 ≥ 5%",
-      "USD/TWD ≥ 33"
+      "美國10年債 ≥ 5%"
     ],
     "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
   },
