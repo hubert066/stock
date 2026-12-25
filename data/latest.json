@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-25T07:38:27.243722+00:00",
+  "generated_at": "2026-12-25T07:50:42.192654+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-24",
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 32.983,
-      "change": -0.0707,
-      "pct": -0.214,
+      "value": 32.985,
+      "change": -0.0687,
+      "pct": -0.208,
       "date": "2026-12-25",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
