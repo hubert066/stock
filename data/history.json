@@ -4381,13 +4381,13 @@
     }
   },
   {
-    "generated_at": "2026-12-24T16:50:23.582410+00:00",
+    "generated_at": "2026-12-25T07:38:27.243722+00:00",
     "coverage": {
       "taiex": "2026-12-24",
       "sp500": "2026-12-24",
       "sox": "2026-12-24",
       "vix": "2026-12-24",
-      "usd_twd": "2026-12-24",
+      "usd_twd": "2026-12-25",
       "us10y": "2026-12-24"
     },
     "prices": {
@@ -4404,9 +4404,9 @@
       "sp500": {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "value": 7426.1099,
-        "change": 47.6699,
-        "pct": 0.646,
+        "value": 7430.9302,
+        "change": 52.4902,
+        "pct": 0.711,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -4414,9 +4414,9 @@
       "nasdaq": {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "value": 25211.959,
-        "change": 182.998,
-        "pct": 0.731,
+        "value": 25187.1504,
+        "change": 158.1895,
+        "pct": 0.632,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
@@ -4424,9 +4424,9 @@
       "dow": {
         "name": "Dow Jones",
         "symbol": "^DJI",
-        "value": 50464.9102,
-        "change": 358.4492,
-        "pct": 0.715,
+        "value": 50539.1484,
+        "change": 432.6875,
+        "pct": 0.864,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -4434,9 +4434,9 @@
       "russell": {
         "name": "Russell 2000",
         "symbol": "^RUT",
-        "value": 2708.5142,
-        "change": 19.7341,
-        "pct": 0.734,
+        "value": 2701.3999,
+        "change": 12.6199,
+        "pct": 0.469,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -4444,9 +4444,9 @@
       "sox": {
         "name": "SOX 費城半導體",
         "symbol": "^SOX",
-        "value": 9821.6846,
-        "change": -9.585,
-        "pct": -0.097,
+        "value": 9743.25,
+        "change": -88.0195,
+        "pct": -0.895,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5ESOX"
@@ -4454,9 +4454,9 @@
       "vix": {
         "name": "VIX",
         "symbol": "^VIX",
-        "value": 14.92,
-        "change": -0.76,
-        "pct": -4.847,
+        "value": 14.82,
+        "change": -0.86,
+        "pct": -5.485,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -4464,19 +4464,19 @@
       "usd_twd": {
         "name": "USD/TWD",
         "symbol": "TWD=X",
-        "value": 32.976,
-        "change": -0.1019,
-        "pct": -0.308,
-        "date": "2026-12-24",
+        "value": 32.983,
+        "change": -0.0707,
+        "pct": -0.214,
+        "date": "2026-12-25",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/TWD%3DX"
       },
       "us10y": {
         "name": "美國10年債殖利率",
         "symbol": "^TNX",
-        "value": 5.03,
-        "change": 0.002,
-        "pct": 0.04,
+        "value": 5.028,
+        "change": 0.0,
+        "pct": 0.0,
         "date": "2026-12-24",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
