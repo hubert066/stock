@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-25T07:50:42.192654+00:00",
+  "generated_at": "2026-12-25T12:33:21.077565+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-24",
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 32.985,
-      "change": -0.0687,
-      "pct": -0.208,
+      "value": 32.989,
+      "change": -0.0647,
+      "pct": -0.196,
       "date": "2026-12-25",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -196,40 +196,40 @@
     {
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
-      "value": 87.05,
-      "change": -3.4,
-      "pct": -3.759,
-      "date": "2026-12-23",
+      "value": 89.25,
+      "change": 2.2,
+      "pct": 2.527,
+      "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
     },
     {
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
-      "value": 50.9,
-      "change": -2.1,
-      "pct": -3.962,
-      "date": "2026-12-23",
+      "value": 52.2,
+      "change": 1.3,
+      "pct": 2.554,
+      "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
     },
     {
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
-      "value": 23.29,
-      "change": -0.29,
-      "pct": -1.23,
-      "date": "2026-12-23",
+      "value": 23.68,
+      "change": 0.39,
+      "pct": 1.675,
+      "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
     },
     {
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
-      "value": 76.25,
-      "change": -0.4,
-      "pct": -0.522,
-      "date": "2026-12-23",
+      "value": 77.1,
+      "change": 0.85,
+      "pct": 1.115,
+      "date": "2026-12-24",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
     },
@@ -251,6 +251,13 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbkJVWkQxNjVlbDNmc0RfUV9ZMk1BZ2Q0MUU1XzVISkhmVzVJMDd4U0l2UjNKdFNINlpCVU1leHJpNkZLZGdXUXZ6N3dXNHh6T1ZLM3BnRGlTcHJSUFRCYjJwR25UM25FN2t3aEk1QnBoMnpFSU81SnVwNFktSjBoZWZIaU04dEh0UGhZZjAydjBINnU3N3ZuZzlGNkhocG5QSkFna2JVVUpXQUtlOUoybWN2dW52b0NwUHIwTVZB?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-24T12:25:03+00:00"
+    },
+    {
+      "region": "美國",
+      "title": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMEZndkFvRnNUN0dMbElWd19RbDJwclhSdnBHZkRya3paTnNpS0J4WTl2UDBuSGhxcmNEaTZJM3JLak5XNUhyN200aVJZZHlkSDVsMkRlN1poWlBERUtEMVIzQXN0S19OT0x6XzBQXzdQNXhWbXVPcHVzZ2JlbFNIT2NvRkRicDZqSlBLMXhrSjZ1R004dlFfSGQ0QnBDc1VqYVNvYnN0MHdEa0J6NGhrYUMyYS0ybmlYdWJiMDBDNTZLY3AwVUxoM0NUR3lwMDdBRWZSc2xySUVuWkY2U0FnY1FQMmkxSU5nMlFBc2x5LXNLb0g2TDUtazF5Ykd0dmc4clJlNF82SXZsdDIybFFPcVBwaw?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-23T21:45:21+00:00"
     },
     {
       "region": "美國",
