@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-25T12:33:21.077565+00:00",
+  "generated_at": "2026-12-25T16:50:24.830043+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-24",
@@ -84,9 +84,9 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 32.989,
-      "change": -0.0647,
-      "pct": -0.196,
+      "value": 32.984,
+      "change": -0.0697,
+      "pct": -0.211,
       "date": "2026-12-25",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -268,13 +268,6 @@
     },
     {
       "region": "美國",
-      "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-23 — cnbctv:33ec603a8094b:0 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UeFBZNkRZY0wzaXRIbkhQN09MbzlITVpRSnFiUk02SlJsTERSWWw3NFdaOXp6Ri1McHg4MzZYaG0tZ19WeUxubzNCYWluQ0ZqQzRwdTNENllSQmRrZzZ3ZnVhcEhPUQ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-23T06:17:07+00:00"
-    },
-    {
-      "region": "美國",
       "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVWlPY1RrWTB0TXl4Q1hWU2RmcnU1cU9kaXlDMTRHa2w4cGhhNVFkcVNmdklOYTJTMEhhRy1KY3ozMlFTNlZnSnBocmdQbXZsUGxRRzY5bFNobUhnSlFMb2stc19sdlZOb2hXczhkaldHTnBPNldiQjJEOGhkVjR6SEhUakhSc3hFOEhjMWg4MGdqeUZUV2NBV2tnMWg4V1EzaDg2TEJDR3ZRZWdmT08wWW9yQUdtY3M3dWZuZVlEelMyaFBWNG9rUm5acmZuekVWT3pvM1BKM081Y1hQMGtUS0NFLUdRanAwVWdodDZ2VUkxcVh3ejQ2QXhmS3ozcjFaRGc?oc=5",
       "source": "TradingView",
@@ -314,13 +307,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0xuYkdUN2Fjc3NEZDdjblhlZUtkU0V4REs2RlFVRGdDQjBzb3VEWnFCY3pIMHNhS1ptWk5XQzF6LUU2Ynpac0lrRmR2eTBRWl84WXNaaVI1blpuNkphbWVKd3N4Q0tMREstbXdaQjk2R3k4eEh4YXIxMGRGV0FfUXViQVVQRE93SWVFTDRnNjVjMlFHNEZyRW1TWnNLaldFTkk2Vnk3WnZ5NTZ5a20yU2RlTmt2UkJhbjh1WXlkOXR3NnE2UVVKcnUyZlR3QmRfYnJtTzltbkxYdw?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-19T02:22:31+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "Short Covering, Year-End Positioning May Be Amplifying Chip Stock Rally, Says UBS — Urges Caution On Rebound - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbGp3bzFGVkRhVXVYdE9LRmppVlpsa3V1LWt0UlVqU2QzQW03LWNsekp0MjF2SFlDdTZoaGJiQXB3bU1Td2tNWEVEblZYVVM1UTFjT053MTdZVHVFNHRkM1JHM3hOM0lsb0ZkeTdqdUdaaDEzOHhHd3kzLUJTQkFOZF9OYU5lbkJ0UU9Dd0ZQSGNJSy1xRUtuNGJkLWMtOHl6bm9WMU9jUnlEMVpZXzNRMmxpUjRUZy1uTHRRTm1SMWRQaUEzOW9Za1JpOThPWDItMXpJX0F3OE1IM0c1YzZnR01UZjdJdlRfZTl1cGVnVEhselNGSHVj?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-18T15:53:59+00:00"
     }
   ],
   "risk": {
