@@ -4716,14 +4716,14 @@
     }
   },
   {
-    "generated_at": "2026-12-29T08:36:18.744720+00:00",
+    "generated_at": "2026-12-29T13:54:25.770972+00:00",
     "coverage": {
       "taiex": "2026-12-29",
       "sp500": "2026-12-28",
       "sox": "2026-12-28",
       "vix": "2026-12-29",
       "usd_twd": "2026-12-29",
-      "us10y": "2026-12-28"
+      "us10y": "2026-12-29"
     },
     "prices": {
       "taiex": {
@@ -4789,9 +4789,9 @@
       "vix": {
         "name": "VIX",
         "symbol": "^VIX",
-        "value": 15.53,
-        "change": 0.1,
-        "pct": 0.648,
+        "value": 15.78,
+        "change": 0.35,
+        "pct": 2.268,
         "date": "2026-12-29",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -4799,9 +4799,9 @@
       "usd_twd": {
         "name": "USD/TWD",
         "symbol": "TWD=X",
-        "value": 33.009,
-        "change": 0.024,
-        "pct": 0.073,
+        "value": 32.998,
+        "change": 0.013,
+        "pct": 0.039,
         "date": "2026-12-29",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -4809,20 +4809,19 @@
       "us10y": {
         "name": "美國10年債殖利率",
         "symbol": "^TNX",
-        "value": 5.036,
-        "change": 0.008,
-        "pct": 0.159,
-        "date": "2026-12-28",
+        "value": 5.064,
+        "change": 0.028,
+        "pct": 0.556,
+        "date": "2026-12-29",
         "source": "Yahoo Finance（非官方、可能延遲）",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
       }
     },
     "risk": {
-      "level": "偏高",
-      "score": 2,
+      "level": "一般",
+      "score": 1,
       "signals": [
-        "美國10年債 ≥ 5%",
-        "USD/TWD ≥ 33"
+        "美國10年債 ≥ 5%"
       ],
       "description": "固定觀察規則，非AI預測、非回測模型或投資建議。"
     }
