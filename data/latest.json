@@ -1,32 +1,32 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-28T20:18:52.064307+00:00",
+  "generated_at": "2026-12-29T08:16:17.717748+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
-    "taiex": "2026-12-28",
+    "taiex": "2026-12-29",
     "sp500": "2026-12-28",
     "sox": "2026-12-28",
     "vix": "2026-12-28",
-    "usd_twd": "2026-12-28",
+    "usd_twd": "2026-12-29",
     "us10y": "2026-12-28"
   },
   "prices": {
     "taiex": {
       "name": "TAIEX 加權指數",
       "symbol": "TAIEX",
-      "value": 37870.34,
-      "change": -169.68,
-      "pct": -0.446,
-      "date": "2026-12-28",
+      "value": 38774.44,
+      "change": 904.1,
+      "pct": 2.387,
+      "date": "2026-12-29",
       "source": "臺灣證券交易所（官方）",
       "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
     },
     "sp500": {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7419.4302,
-      "change": -11.5,
-      "pct": -0.155,
+      "value": 7418.9702,
+      "change": -11.96,
+      "pct": -0.161,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -34,9 +34,9 @@
     "nasdaq": {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "value": 25082.0527,
-      "change": -105.0977,
-      "pct": -0.417,
+      "value": 25090.6309,
+      "change": -96.5195,
+      "pct": -0.383,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EIXIC"
@@ -44,9 +44,9 @@
     "dow": {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "value": 50515.4883,
-      "change": -23.6602,
-      "pct": -0.047,
+      "value": 50481.9219,
+      "change": -57.2266,
+      "pct": -0.113,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -54,9 +54,9 @@
     "russell": {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2692.5884,
-      "change": -8.8115,
-      "pct": -0.326,
+      "value": 2692.1899,
+      "change": -9.21,
+      "pct": -0.341,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -64,9 +64,9 @@
     "sox": {
       "name": "SOX 費城半導體",
       "symbol": "^SOX",
-      "value": 9778.4014,
-      "change": 35.1514,
-      "pct": 0.361,
+      "value": 9825.0703,
+      "change": 81.8203,
+      "pct": 0.84,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5ESOX"
@@ -74,9 +74,9 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 15.6,
-      "change": 0.78,
-      "pct": 5.263,
+      "value": 15.43,
+      "change": 0.61,
+      "pct": 4.116,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
@@ -84,10 +84,10 @@
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.052,
-      "change": -0.0017,
-      "pct": -0.005,
-      "date": "2026-12-28",
+      "value": 33.013,
+      "change": 0.028,
+      "pct": 0.085,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
     },
@@ -106,49 +106,49 @@
     {
       "name": "台積電",
       "symbol": "2330.TW",
-      "value": 2120.0,
-      "change": 55.0,
-      "pct": 2.663,
-      "date": "2026-12-24",
+      "value": 2140.0,
+      "change": 20.0,
+      "pct": 0.943,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2330.TW"
     },
     {
       "name": "聯發科",
       "symbol": "2454.TW",
-      "value": 3515.0,
-      "change": 5.0,
-      "pct": 0.142,
-      "date": "2026-12-24",
+      "value": 3675.0,
+      "change": 200.0,
+      "pct": 5.755,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2454.TW"
     },
     {
       "name": "台達電",
       "symbol": "2308.TW",
-      "value": 1035.0,
-      "change": 45.0,
-      "pct": 4.545,
-      "date": "2026-12-24",
+      "value": 1100.0,
+      "change": 55.0,
+      "pct": 5.263,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2308.TW"
     },
     {
       "name": "鴻海",
       "symbol": "2317.TW",
-      "value": 225.0,
-      "change": 5.5,
-      "pct": 2.506,
-      "date": "2026-12-24",
+      "value": 229.0,
+      "change": 6.0,
+      "pct": 2.691,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/2317.TW"
     },
     {
       "name": "Nvidia",
       "symbol": "NVDA",
-      "value": 142.0388,
-      "change": 0.2088,
-      "pct": 0.147,
+      "value": 141.85,
+      "change": 0.02,
+      "pct": 0.014,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/NVDA"
@@ -156,9 +156,9 @@
     {
       "name": "AMD",
       "symbol": "AMD",
-      "value": 479.71,
-      "change": -1.39,
-      "pct": -0.289,
+      "value": 484.13,
+      "change": 3.03,
+      "pct": 0.63,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/AMD"
@@ -166,9 +166,9 @@
     {
       "name": "Broadcom",
       "symbol": "AVGO",
-      "value": 401.8,
-      "change": 3.42,
-      "pct": 0.858,
+      "value": 404.12,
+      "change": 5.74,
+      "pct": 1.441,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/AVGO"
@@ -176,9 +176,9 @@
     {
       "name": "Micron",
       "symbol": "MU",
-      "value": 742.98,
-      "change": -17.21,
-      "pct": -2.264,
+      "value": 746.26,
+      "change": -13.93,
+      "pct": -1.832,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/MU"
@@ -186,9 +186,9 @@
     {
       "name": "Microsoft",
       "symbol": "MSFT",
-      "value": 464.55,
-      "change": -2.08,
-      "pct": -0.446,
+      "value": 463.73,
+      "change": -2.9,
+      "pct": -0.621,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/MSFT"
@@ -196,49 +196,49 @@
     {
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
-      "value": 88.85,
-      "change": -0.4,
-      "pct": -0.448,
-      "date": "2026-12-28",
+      "value": 90.8,
+      "change": 1.95,
+      "pct": 2.195,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
     },
     {
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
-      "value": 51.95,
-      "change": -0.25,
-      "pct": -0.479,
-      "date": "2026-12-28",
+      "value": 53.25,
+      "change": 1.3,
+      "pct": 2.502,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
     },
     {
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
-      "value": 23.6,
-      "change": -0.08,
-      "pct": -0.338,
-      "date": "2026-12-28",
+      "value": 23.73,
+      "change": 0.13,
+      "pct": 0.551,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
     },
     {
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
-      "value": 77.15,
-      "change": 0.05,
-      "pct": 0.065,
-      "date": "2026-12-28",
+      "value": 77.3,
+      "change": 0.15,
+      "pct": 0.194,
+      "date": "2026-12-29",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
     },
     {
       "name": "VOO Vanguard S&P500",
       "symbol": "VOO",
-      "value": 679.3,
-      "change": -1.38,
-      "pct": -0.203,
+      "value": 679.22,
+      "change": -1.46,
+      "pct": -0.214,
       "date": "2026-12-28",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/VOO"
@@ -275,13 +275,6 @@
     },
     {
       "region": "美國",
-      "title": "Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRnRoWE9lcDdaajdHMGFVY2FsZ0xJV0c0QmRGdWU3dG5jNzZhUEJUYjNaVDQycUZzd3dvZmdIWTFYekJKV1pTZ29nYnE4TUsyNFVBSzB3bENOM1JQekN4OGlWN1NJZjBLbkd0d044U0xnNTFHcFR4dUE5RGV5YnR5Qy1vNUNVMEthd3lmVHppZm5nMUNrWko0ekliYnNyLUxwX1ZUc2ZMVkdTV3ZwOTJBLW8tZ2Nzc3d0eWdydmJZQ0xXRlZlWC13?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-23T21:21:21+00:00"
-    },
-    {
-      "region": "美國",
       "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVWlPY1RrWTB0TXl4Q1hWU2RmcnU1cU9kaXlDMTRHa2w4cGhhNVFkcVNmdklOYTJTMEhhRy1KY3ozMlFTNlZnSnBocmdQbXZsUGxRRzY5bFNobUhnSlFMb2stc19sdlZOb2hXczhkaldHTnBPNldiQjJEOGhkVjR6SEhUakhSc3hFOEhjMWg4MGdqeUZUV2NBV2tnMWg4V1EzaDg2TEJDR3ZRZWdmT08wWW9yQUdtY3M3dWZuZVlEelMyaFBWNG9rUm5acmZuekVWT3pvM1BKM081Y1hQMGtUS0NFLUdRanAwVWdodDZ2VUkxcVh3ejQ2QXhmS3ozcjFaRGc?oc=5",
       "source": "TradingView",
@@ -293,13 +286,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazI2amlaQ2Y0NjRfd05UVjF6UURHRVo1cmVNSFBKUkxqUkhRM1VhWm9lc0s2Um5aQWFiTEpiSWlMNGN4QlpMVTJuTlNpYUVjaElydzBSM0owLWN5OVJvc3pjLWotMDN3SDNEeERpMFBsZUhjM19ReWVVcmVqVlVGR1lZYmNWY21NRlVpVDcwZjc2S2lod1VRQTBydjVHQkwwZ3hMVUN3VEJoLS1hYmZnQm1LemNMSmZzSklFaXdBeGZpei1yMFdLTExyMVdHWkxHWlJwZA?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-22T14:43:09+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "S&P 500 rises for fourth session as tech stocks lead holiday week rally - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRzJkZFkzUERYUmp0YkxvUDB1anY0WkNYRW1wRkZ1U1ZNT1JGS1dzbTVRZ0FyRE9iUDdwbEZLVEROSTl0Z3ZidFJ6R3dQajR1TE9qRTZBT1NIZ0hUNWJLallIaDlIMlRnWnloUFlFa0V0SURKaVRnekEycW1rX194MDJnQnFqZTlXX1FPNG5XeVdSb0VhZzJBcU1jNzlfbUkzdkpYTER2d19heE5ERHVwbVVCYzFMVXlMV0FlaGYzSTVkdlc0R3c?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-21T21:23:05+00:00"
     }
   ],
   "risk": {
