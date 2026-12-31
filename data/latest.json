@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-31T08:12:49.297895+00:00",
+  "generated_at": "2026-12-31T13:26:13.721003+00:00",
   "display_timezone": "Asia/Taipei",
   "coverage": {
     "taiex": "2026-12-31",
     "sp500": "2026-12-30",
     "sox": "2026-12-30",
-    "vix": "2026-12-30",
+    "vix": "2026-12-31",
     "usd_twd": "2026-12-31",
     "us10y": "2026-12-30"
   },
@@ -74,19 +74,19 @@
     "vix": {
       "name": "VIX",
       "symbol": "^VIX",
-      "value": 16.82,
-      "change": 1.27,
-      "pct": 8.167,
-      "date": "2026-12-30",
+      "value": 18.04,
+      "change": 1.22,
+      "pct": 7.253,
+      "date": "2026-12-31",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     "usd_twd": {
       "name": "USD/TWD",
       "symbol": "TWD=X",
-      "value": 33.088,
-      "change": 0.082,
-      "pct": 0.248,
+      "value": 33.11,
+      "change": 0.104,
+      "pct": 0.315,
       "date": "2026-12-31",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/TWD%3DX"
@@ -197,8 +197,8 @@
       "name": "0050 元大台灣50",
       "symbol": "0050.TW",
       "value": 90.9,
-      "change": 0.1,
-      "pct": 0.11,
+      "change": -0.6,
+      "pct": -0.656,
       "date": "2026-12-31",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0050.TW"
@@ -207,8 +207,8 @@
       "name": "0052 富邦科技",
       "symbol": "0052.TW",
       "value": 53.05,
-      "change": -0.2,
-      "pct": -0.376,
+      "change": -0.4,
+      "pct": -0.748,
       "date": "2026-12-31",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/0052.TW"
@@ -217,8 +217,8 @@
       "name": "00662 富邦NASDAQ",
       "symbol": "00662.TW",
       "value": 23.41,
-      "change": -0.32,
-      "pct": -1.349,
+      "change": -0.24,
+      "pct": -1.015,
       "date": "2026-12-31",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00662.TW"
@@ -227,8 +227,8 @@
       "name": "00646 元大S&P500",
       "symbol": "00646.TW",
       "value": 76.35,
-      "change": -0.95,
-      "pct": -1.229,
+      "change": -0.75,
+      "pct": -0.973,
       "date": "2026-12-31",
       "source": "Yahoo Finance（非官方、可能延遲）",
       "url": "https://finance.yahoo.com/quote/00646.TW"
@@ -251,13 +251,6 @@
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOampuZjUyMEM0Z0lKZnRPUHR5dC1zNWZwWGRRa2VYcjNmUGNia1hGVHgxRnJqNC1XSjlEeU95dWpJNnVDcWhGaHRDSWQtVUFXd2FwSlZrSENYdkhfRUVrUHhXWWhpMUNlYS13WnJ1WW92QmVFVHl1cnlWUGpkRDd2QVpGVXdzUlgxc3RraU9HV1VJR0dablpyRE9LQjRDSmNDa05pV2FNeHVjY05Ja3k1NmhFRUZrN1ZFc1pzek1hRjQ2eENLLXZSeTBKalRUU2hqc1UwT3pkY0lnR09rR1Z3MHZ5OXk3Nl90MDNEdXRMeWs1YmNRVmpaU01iSmZONWM?oc=5",
       "source": "TradingView",
       "published_at": "2026-12-29T22:53:25+00:00"
-    },
-    {
-      "region": "美國",
-      "title": "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRk9KcUZCU180UktNSXpXTFZtR3dtS1c0aXo5TElfX29QZDI1dlVaY0tjTjJxZWQ5MGtrbkdubE9QZ1lWcXdlYmZRaWtuWUcxYkpMUU5Udzl0VkRJRXUwdjV4YUpyNkNLQVN3c2VJbV9mWWY4cmV4MHlnZHoxc1hrRmREOTdkRUUxRzVldlYxRzRPY0xENWJQc0NfZTFnbzRKc0lhVm1OM2YzOVpXV214ZzJCbURFOFNESTIyaTVEbzNHT1JKM3VnS2VEQWt5V2w1SE9qSkdDTFBuQQ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-28T23:48:57+00:00"
     },
     {
       "region": "美國",
